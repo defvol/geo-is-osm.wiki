@@ -66,3 +66,28 @@ AND (tags @> '"wheelchair"=>"yes"');
 
 El primer resultado está en: http://www.openstreetmap.org/node/1499856624
 
+¿Dónde puedo comer en Guadalajara?
+```sql
+SELECT name, 
+  tags->'cuisine' AS "Tipo de cocina",
+  ST_X(ST_Transform(way, 4326)) lng,
+  ST_Y(ST_Transform(way, 4326)) lat
+FROM planet_osm_point
+WHERE way && ST_Transform(
+  ST_MakeEnvelope(-103.47816467285156, 20.58586702470395, -103.25981140136719, 20.779868983410857, 4326)
+  , 3857)
+AND (tags ? 'cuisine');
+```
+
+¿Qué tipo de comida predomina en Guadalajara?
+```sql
+SELECT tags->'cuisine' AS cuisine,
+  COUNT(*) AS cuenta
+FROM planet_osm_point
+WHERE way && ST_Transform(
+  ST_MakeEnvelope(-103.47816467285156, 20.58586702470395, -103.25981140136719, 20.779868983410857, 4326)
+  , 3857)
+AND (tags ? 'cuisine')
+GROUP BY cuisine
+ORDER BY cuenta DESC;
+```
