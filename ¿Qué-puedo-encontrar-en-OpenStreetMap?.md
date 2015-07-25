@@ -31,6 +31,10 @@ SELECT COUNT(*) FROM planet_osm_point;
 
 ¿Y en Guadalajara?
 
+En geojson.io puedes trazar polígonos y ver las coordenadas resultantes en GeoJSON
+
+![bbox de gdl](https://raw.githubusercontent.com/rodowi/geo-is-osm/master/images/bbox-geojson-io.png)
+
 ```sql
 SELECT COUNT(*)
 FROM planet_osm_point
