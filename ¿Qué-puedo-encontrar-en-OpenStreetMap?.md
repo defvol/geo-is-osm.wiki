@@ -14,4 +14,10 @@ osm2pgsql --database osm --username georod --hstore mexico-latest.osm.pbf
 
 Nota: por _default_ importará con proyección SRS 900913 (Spherical Mercator)
 
+### Crea una base de datos con PostGIS
+
+```
+createdb --encoding=UTF8 --owner=georod osm
+psql -d osm -c 'CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology; CREATE EXTENSION hstore;'  
+```
 
