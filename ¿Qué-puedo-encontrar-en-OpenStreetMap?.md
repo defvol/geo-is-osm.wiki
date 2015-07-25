@@ -52,4 +52,16 @@ ORDER BY count DESC, key
 LIMIT 20;
 ```
 
+Accesibilidad en Guadalajara:
+```sql
+SELECT *
+FROM planet_osm_point
+WHERE way && ST_Transform(
+  ST_MakeEnvelope(-103.47816467285156, 20.58586702470395, -103.25981140136719, 20.779868983410857, 4326)
+  , 3857)
+AND (tags @> '"wheelchair"=>"yes"');
+```
+
+http://www.openstreetmap.org/node/1499856624
+
 http://wiki.openstreetmap.org/wiki/Map_Features
