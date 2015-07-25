@@ -21,3 +21,12 @@ createdb --encoding=UTF8 --owner=georod osm
 psql -d osm -c 'CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology; CREATE EXTENSION hstore;'  
 ```
 
+### ¿Qué puedo encontrar en OpenStreetMap?  
+
+```sql
+SELECT COUNT(*) FROM planet_osm_point;
+```
+
+215733 nodos en México al 2015-06-24
+
+
