@@ -23,10 +23,17 @@ psql -d osm -c 'CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology; CRE
 
 ### ¿Qué puedo encontrar en OpenStreetMap?  
 
+En México hay 215733 nodos en México al 2015-06-24:
+
 ```sql
 SELECT COUNT(*) FROM planet_osm_point;
 ```
 
-215733 nodos en México al 2015-06-24
-
-
+Las 20 etiquetas más activas:
+```sql
+SELECT key, count(*) FROM
+  (SELECT (each(tags)).key FROM planet_osm_point) AS stat
+GROUP BY key
+ORDER BY count DESC, key
+LIMIT 20;
+```
