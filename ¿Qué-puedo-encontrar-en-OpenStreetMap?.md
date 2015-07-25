@@ -29,6 +29,16 @@ En México hay 215733 nodos en México al 2015-06-24:
 SELECT COUNT(*) FROM planet_osm_point;
 ```
 
+¿Y en Guadalajara?
+
+```sql
+SELECT COUNT(*)
+FROM planet_osm_point
+WHERE way && ST_Transform(
+  ST_MakeEnvelope(-103.47816467285156, 20.58586702470395, -103.25981140136719, 20.779868983410857, 4326)
+  , 3857);
+```
+
 Las 20 etiquetas más activas:
 ```sql
 SELECT key, count(*) FROM
@@ -37,3 +47,5 @@ GROUP BY key
 ORDER BY count DESC, key
 LIMIT 20;
 ```
+
+http://wiki.openstreetmap.org/wiki/Map_Features
