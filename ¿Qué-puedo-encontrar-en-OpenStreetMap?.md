@@ -23,6 +23,8 @@ psql -d osm -c 'CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology; CRE
 
 ### ¿Qué puedo encontrar en OpenStreetMap?  
 
+[Ver la lista de etiquetas en la Wiki de OpenStreetMap](http://wiki.openstreetmap.org/wiki/Map_Features)
+
 En México hay 215733 nodos en México al 2015-06-24:
 
 ```sql
@@ -62,6 +64,5 @@ WHERE way && ST_Transform(
 AND (tags @> '"wheelchair"=>"yes"');
 ```
 
-http://www.openstreetmap.org/node/1499856624
+El primer resultado está en: http://www.openstreetmap.org/node/1499856624
 
-http://wiki.openstreetmap.org/wiki/Map_Features
