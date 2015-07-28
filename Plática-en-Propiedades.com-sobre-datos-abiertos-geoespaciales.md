@@ -45,6 +45,8 @@ Intentaremos hacer un Zestimate rudimentario con:
   - OpenStreetMap
   - Foursquare
 
+---
+
 ### 1. Extracción de Datos
 
 1.1 Descargar datos de [datos.gob.mx](http://datos.gob.mx/)
@@ -88,6 +90,8 @@ GROUP BY cve_ent, cve_mun, cve_loc, ageb, manzana;
 * [Loading Data into PostGIS from the command line - OpenGeo Suite](http://suite.opengeo.org/4.1/dataadmin/pgGettingStarted/shp2pgsql.html)  
 * [Diccionario de datos del DENUE](http://www3.inegi.org.mx/rnm/index.php/catalog/16/datafile/F3)  
 * [Código de actividad económica (SCIAN)](http://www3.inegi.org.mx/sistemas/SCIAN/scian.aspx)   
+
+---
 
 ### 2. Procesamiento de Datos
 
@@ -141,6 +145,8 @@ Dice [Mike Bostock](https://twitter.com/mbostock) que definamos el tamaño desde
 * [Diccionario de Datos del SCINCE - INEGI](http://www.inegi.org.mx/est/scince/scince2010.aspx?_file=/est/contenidos/Proyectos/ccpv/cpv2010/doc/diccionariodatosscince.pdf)  
 * [Problems converting from shape to topojson - Stackoverflow](http://stackoverflow.com/questions/22081863/problems-converting-from-shape-to-topojson) 
 
+---
+
 ### 3. Presentación
 
 Para hacer un choropleth hay que saber la escala de nuestros datos
@@ -179,6 +185,8 @@ Y se me olvidó el marco geoestadístico (que trae datos demográficos):
 ➜ shp2pgsql -I -s 4326 df_manzanas.shp df_manzanas | psql -U georod -d gov
 
 _Nota: Hay 63239 manzanas en el DF_
+
+---
 
 ### 4. Agreguemos una capa social más dinámica
 
@@ -232,3 +240,13 @@ GROUP BY cvegeo
 - http://postgis.net/docs/manual-1.4/ST_Contains.html
 - http://postgis.net/docs/ST_GeomFromText.html
 - http://stackoverflow.com/questions/2987433/how-to-import-csv-file-data-into-a-postgres-table
+
+---
+
+### 5. Conclusiones 
+
+Con diferentes fuentes de información oficiales y no oficiales podemos calcular la relevancia de una región de la ciudad para cierta población. Esto nos podría servir para calcular desde valor inmobiliario hasta generar mejor planeación urbana. 
+
+Estas mismas recetas pueden servir para incorporar otras fuentes como Twitter, precio de venta y renta de sitios de inmobiliarias, catastro, y OpenStreetMap. 
+
+Checa las otras referencias de esta Wiki para darte más ideas.
