@@ -115,7 +115,7 @@ Si queremos hacer cosas fancy en Web, el formato por excelencia es [GeoJSON](htt
 
 Y lo mejor es que puedes usar D3.js, para hacer cosas como
 
-[![choropleth](http://bl.ocks.org/mbostock/raw/8ca036b3505121279daf/thumbnail.png)](http://bl.ocks.org/mbostock/4060606)
+[![choropleth](https://camo.githubusercontent.com/0afefbc191693b8ecaea58cda0b587a908fc0174/687474703a2f2f64336a732e6f72672f65782f63686f726f706c6574682e706e67)](https://github.com/mbostock/d3/wiki/Gallery)
 
 ```bash
 ➜ topojson --out df_manzanas_pob4.simple.json --simplify -- df_manzanas_pob4.shp
