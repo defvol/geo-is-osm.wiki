@@ -134,11 +134,52 @@ Dice [Mike Bostock](https://twitter.com/mbostock) que definamos el tamaño desde
 625K sin variables
 992K con las vars CVEGEO, POB4
 
+[ver demos/d3/map.html](#)
+
 **Referencias**
 * [Manual de cartografía geoestadística - INEGI](http://www.inegi.org.mx/geo/contenidos/geoestadistica/doc/manual_cartografia_censal.pdf)
 * [Diccionario de Datos del SCINCE - INEGI](http://www.inegi.org.mx/est/scince/scince2010.aspx?_file=/est/contenidos/Proyectos/ccpv/cpv2010/doc/diccionariodatosscince.pdf)  
 * [Problems converting from shape to topojson - Stackoverflow](http://stackoverflow.com/questions/22081863/problems-converting-from-shape-to-topojson) 
 
 ### 3. Presentación
+
+Para hacer un choropleth hay que saber la escala de nuestros datos
+
+```bash
+➜ csvstat df_entretenimiento.csv
+  1. cvegeo
+<type 'unicode'>
+Nulls: False
+Unique values: 4310
+Max length: 16
+  2. frec
+<type 'int'>
+Nulls: False
+Min: 1
+Max: 36
+```
+
+y de colores http://colorbrewer2.org
+
+_Nota: csvstat es parte de las herramientas del [csvkit](https://csvkit.readthedocs.org/), altamente recomendado!_  
+
+[ver demos/d3/choropleth.html](#)
+
+Más capas: escuelas preescolar
+
+```sql
+SELECT cve_ent || cve_mun || cve_loc || ageb || manzana AS cvegeo
+    , COUNT(*) AS frec
+FROM denue_09
+WHERE codigo_act LIKE '61111%'
+GROUP BY cve_ent, cve_mun, cve_loc, ageb, manzana;
+```
+
+Y se me olvidó el marco geoestadístico (que trae datos demográficos):
+➜ shp2pgsql -I -s 4326 df_manzanas.shp df_manzanas | psql -U georod -d gov
+
+_Nota: Hay 63239 manzanas en el DF_
+
+### 4. Agreguemos una capa social más dinámica
 
 WIP
