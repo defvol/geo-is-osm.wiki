@@ -186,6 +186,9 @@ _Nota: Hay 63239 manzanas en el DF_
 
 [¿Qué es foursquare?](https://foursquare.com/) 
 
+Con Foursquare podemos medir el pulso de la actividad social de nuestras ciudades. Ve este video:
+[Foursquare check-ins show the pulse of New York City and Tokyo](https://vimeo.com/62289901).
+
 Explora el API en: https://developer.foursquare.com/docs/explore
 
 ¿Dónde hacen checkins mis amigos?  
@@ -225,3 +228,7 @@ ST_Contains(geom,
 GROUP BY cvegeo
 ```
 
+**Referencias**  
+- http://postgis.net/docs/manual-1.4/ST_Contains.html
+- http://postgis.net/docs/ST_GeomFromText.html
+- http://stackoverflow.com/questions/2987433/how-to-import-csv-file-data-into-a-postgres-table
