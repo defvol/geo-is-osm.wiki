@@ -36,6 +36,15 @@ Haremos el ejercicio de hacer un Zestimate rudimentario utilizando conjuntos de 
 
 **Caso:** una pareja joven, buscando una zona con escuelas preescolares a walking-distance, ciclovías, y demografía con familias con niños chicos. Y con parques y entrenamiento sano cerca.
 
+Intentaremos hacer un Zestimate rudimentario con:
+- Fuentes oficiales
+  - Censo de INEGI
+  - DENUE de INEGI
+  - Escuelas de SEP
+- Fuentes no oficiales
+  - OpenStreetMap
+  - Foursquare
+
 ### 1. Extracción de Datos
 
 1.1 Descargar datos de [datos.gob.mx](http://datos.gob.mx/)
@@ -82,14 +91,37 @@ GROUP BY cve_ent, cve_mun, cve_loc, ageb, manzana;
 
 ### 2. Procesamiento de Datos
 
-Haré un Zestimate rudimentario con:
-- Fuentes oficiales
-  - Censo de INEGI
-  - DENUE de INEGI
-  - Escuelas de SEP
-- Fuentes no oficiales
-  - OpenStreetMap
-  - Foursquare
+Para agregar la capa geopolítica, necesitamos procesar los datos del marco geoestadístico.
+
+_Nota: SHP son pesados, filtraremos sólo campos de interés, y usaremos técnicas de compresión._
+
+¿Qué tienen los Shapefiles?
+
+```bash
+➜ ogrinfo -so df_manzanas.shp -sql "SELECT * FROM df_manzanas"
+```
+
+De las variables POB* podemos obtener demografía, p. ej. POB4 significa "Población de 3 a 5 años"
+
+_Nota: tomaremos el campo CVEGEO y POB4._
+
+```bash
+➜ ogr2ogr df_manzanas_pob4.shp df_manzanas.shp -sql "SELECT CVEGEO, POB4 FROM df_manzanas"
+```
+
+_Nota: pasamos de 40MB a 16MB, ahorita verán por qué es importante_
+
+Si queremos hacer cosas fancy en Web, el formato por excelencia es [GeoJSON](http://geojson.org/), y si tenemos problemas de cantidad de información (exceso), comprimimos con [TopoJSON](https://github.com/mbostock/topojson/).
+
+Y lo mejor es que puedes usar D3.js, para hacer cosas como
+
+[![choropleth](http://bl.ocks.org/mbostock/raw/8ca036b3505121279daf/thumbnail.png)](http://bl.ocks.org/mbostock/4060606)
+
+```bash
+➜ topojson --out df_manzanas_pob4.simple.json --simplify -- df_manzanas_pob4.shp
+```
+
+35K!
 
 ### 3. Presentación
 
