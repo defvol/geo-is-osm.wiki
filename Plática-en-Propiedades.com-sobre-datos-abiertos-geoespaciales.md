@@ -38,7 +38,26 @@ Haremos el ejercicio de hacer un Zestimate rudimentario utilizando conjuntos de 
 
 ### 1. Extracción de Datos
 
-datos.gob.mx
+1.1 Descargar datos de [datos.gob.mx](http://datos.gob.mx/)
+
+Bajemos el Directorio Estadístico Nacional de Unidades Económicas del DF ([DENUE](http://busca.datos.gob.mx/#/conjuntos/directorio-estadistico-nacional-de-unidades-economicas-denue-por-entidad-federativa))
+
+1.2 Importar datos a un DBMS
+
+Vamos a importar los SHP a [postgresql](http://www.postgresql.org/).
+
+```bash
+➜ shp2pgsql -I -s 4326 -W LATIN1 DENUE_INEGI_1_09.shp denue_09 | psql -U georod -d gov
+```
+
+_Nota: tuvimos que especificar codificación -W LATIN1_
+
+Probando, probando. ¿Cuántas unidades económicas hay en el DF?
+
+```sql
+SELECT count(*) FROM denue_09;
+```
+452347
 
 ### 2. Procesamiento de Datos
 
