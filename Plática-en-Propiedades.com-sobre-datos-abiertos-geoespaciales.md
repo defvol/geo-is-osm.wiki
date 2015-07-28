@@ -182,4 +182,23 @@ _Nota: Hay 63239 manzanas en el DF_
 
 ### 4. Agreguemos una capa social más dinámica
 
-WIP
+4.1 Foursquare
+
+Explora el API en: https://developer.foursquare.com/docs/explore
+
+¿Dónde hacen checkins mis amigos?
+https://api.foursquare.com/v2/checkins/recent?oauth_token=FOO&v=20150722
+
+¿o dónde hay más cafés?
+https://api.foursquare.com/v2/venues/search?query=coffee&intent=browse&near=Mexico%20City&radius=20000&oauth_token=FOO&v=20150722
+
+_Nota: debes tener un oauth_token válido para generar la petición._
+
+Procesamos el JSON para formar un arreglo de coordenadas geográficas (lat,lng) de los checkins recientes
+➜ cat 4SQ_recent.json | jq '[ .response.recent[].venue.location | {lat,lng} ]'
+➜ json2csv -i 4SQ_recent_latlng.json -o 4SQ_recent_latlng.csv
+
+Visualización rápida de los 50 checkins y su concentración: https://rodowi.cartodb.com/tables/table_4sq_recent_latlng/map
+
+_Nota: uso [jq](http://stedolan.github.io/jq/manual/) para hacer operaciones sobre el JSON desde la línea de comandos._
+
