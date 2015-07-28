@@ -7,12 +7,12 @@ La información existía allá fuera, Zillow sólo la presentó y procesó de ma
 Censos, permisos de construcción, estadísticas de crimen, son algunas de las fuentes que utilizan.
 
 La receta secreta es el Zestimate:  
-1. que relaciona el valor de la casa con sus alrededores
-- precios de venta del vecindario
-- características físicas
-- información de impuestos
+1. que relaciona el valor de la casa con sus alrededores  
+2. precios de venta del vecindario  
+3. características físicas  
+4. información de impuestos
 
-**Referencias: **
+**Referencias:**  
 [Data into Dollars: Zillow Open Data for Your Open House](http://www.socrata.com/blog/data-dollars-zillow-open-data-open-house/)
 
 **Apertura**
