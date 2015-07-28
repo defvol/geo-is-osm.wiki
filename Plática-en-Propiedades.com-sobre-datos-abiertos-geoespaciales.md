@@ -23,7 +23,7 @@ Es así que Zillow ha estado activo en la organización de Hackathons en colabor
 Stan Humphries, economista en jefe de la empresa, asegura que en la filosofía de Zillow está practicar la transparencia de vuelta, es por eso que así como obtuvieron datos de manera libre, así son regresados a los usuarios; nunca han cobrado por el acceso a sus datos.
 
 P. ej. el sitio de acceso a datos para investigación y el API:  
-http://www.zillow.com/research/data
-http://www.zillow.com/howto/api/APIOverview.htm
+http://www.zillow.com/research/data  
+http://www.zillow.com/howto/api/APIOverview.htm  
 
 
