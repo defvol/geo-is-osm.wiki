@@ -36,11 +36,11 @@ Haremos el ejercicio de hacer un Zestimate rudimentario utilizando conjuntos de 
 
 **Caso:** una pareja joven, buscando una zona con escuelas preescolares a walking-distance, ciclovías, y demografía con familias con niños chicos. Y con parques y entrenamiento sano cerca.
 
-### Extracción de Datos
+### 1. Extracción de Datos
 
 datos.gob.mx
 
-### Procesamiento de Datos
+### 2. Procesamiento de Datos
 
 Haré un Zestimate rudimentario con:
 - Fuentes oficiales
@@ -51,7 +51,7 @@ Haré un Zestimate rudimentario con:
   - OpenStreetMap
   - Foursquare
 
-### Presentación
+### 3. Presentación
 
 - Heatmaps
 - Choropleth
