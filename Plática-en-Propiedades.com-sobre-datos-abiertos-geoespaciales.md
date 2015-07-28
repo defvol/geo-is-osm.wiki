@@ -26,4 +26,27 @@ P. ej. el sitio de acceso a datos para investigación y el API:
 http://www.zillow.com/research/data  
 http://www.zillow.com/howto/api/APIOverview.htm  
 
+## El Zillow Mexicano
 
+En México desde el 20 de febrero de 2015, toda la APF está obligada a publicar datos abiertos, según el ["Decreto por el que se establece la regulación en materia de Datos Abiertos”](http://www.dof.gob.mx/nota_detalle.php?codigo=5382838&fecha=20/02/2015). Lo mismo con la Información de Interés Nacional de INEGI, desde el 04 de Diciembre de 2014, con el [“ACUERDO por el que se aprueba la Norma Técnica para el acceso y publicación de Datos Abiertos de la Información Estadística y Geográfica de Interés Nacional”](http://dof.gob.mx/nota_detalle.php?codigo=5374183&fecha=04/12/2014).
+
+Haremos el ejercicio de hacer un Zestimate rudimentario utilizando conjuntos de datos de censos de vivienda, económicos, y algunas variables de interés, como escuelas y movilidad.
+
+**Nota:** En un escenario ideal, tendríamos precios de compra-venta, impuestos, e información catastral.
+
+**Caso:** una pareja joven, buscando una zona con escuelas preescolares a walking-distance, ciclovías, y demografía con familias con niños chicos. Y con parques y entrenamiento sano cerca.
+
+### Extracción de Datos
+
+datos.gob.mx
+
+### Procesamiento de Datos
+
+Haré un Zestimate rudimentario con:
+- Fuentes oficiales
+  - Censo de INEGI
+  - DENUE de INEGI
+  - Escuelas de SEP
+- Fuentes no oficiales
+  - OpenStreetMap
+  - Foursquare
