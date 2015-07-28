@@ -59,6 +59,27 @@ SELECT count(*) FROM denue_09;
 ```
 452347
 
+Revisando el campo codigo_act, vemos que es una clave de actividad económica ([SCIAN](http://www3.inegi.org.mx/sistemas/SCIAN/scian.aspx)):
+
+* 71 Servicios de esparcimiento culturales y deportivos, y otros servicios recreativos
+* 712 Museos, sitios históricos, zoológicos y similares
+* 7131 Parques con instalaciones recreativas y casas de juegos electrónicos
+* 7139 Otros servicios recreativos (golf, boliche, marina)
+
+Lugares de "esparcimiento cultural" por manzana en el DF:
+```sql
+SELECT cve_ent || cve_mun || cve_loc || ageb || manzana AS cvegeo
+    , COUNT(*) AS frec
+FROM denue_09
+WHERE codigo_act LIKE '71%'
+GROUP BY cve_ent, cve_mun, cve_loc, ageb, manzana;
+```
+
+**Referencias**  
+* [Loading Data into PostGIS from the command line - OpenGeo Suite](http://suite.opengeo.org/4.1/dataadmin/pgGettingStarted/shp2pgsql.html)  
+* [Diccionario de datos del DENUE](http://www3.inegi.org.mx/rnm/index.php/catalog/16/datafile/F3)  
+* [Código de actividad económica (SCIAN)](http://www3.inegi.org.mx/sistemas/SCIAN/scian.aspx)   
+
 ### 2. Procesamiento de Datos
 
 Haré un Zestimate rudimentario con:
