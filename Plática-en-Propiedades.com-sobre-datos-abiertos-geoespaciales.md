@@ -6,7 +6,7 @@ La información existía allá fuera, Zillow sólo la presentó y procesó de ma
 
 Censos, permisos de construcción, estadísticas de crimen, son algunas de las fuentes que utilizan.
 
-La receta secreta es el Zestimate:
+La receta secreta es el Zestimate:  
 1. que relaciona el valor de la casa con sus alrededores
 - precios de venta del vecindario
 - características físicas
