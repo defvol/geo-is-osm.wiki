@@ -15,7 +15,7 @@ La receta secreta es el Zestimate:
 **Referencias:**  
 [Data into Dollars: Zillow Open Data for Your Open House](http://www.socrata.com/blog/data-dollars-zillow-open-data-open-house/)
 
-**Apertura**
+**Apertura**  
 En los últimos años ha quedado claro que el movimiento de Civic Hacking puede generar nuevos servicios y productos, ya que promueve la colaboración entre industrias, academia, y gobiernos de todos los niveles.
 
 Es así que Zillow ha estado activo en la organización de Hackathons en colaboración con dependencias como el Departamento de Vivienda de EEUU y con universidades como UW.
