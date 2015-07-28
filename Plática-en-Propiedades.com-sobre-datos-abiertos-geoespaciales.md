@@ -123,7 +123,22 @@ Y lo mejor es que puedes usar D3.js, para hacer cosas como
 
 35K!
 
+Dammit, no se ve el mapa!
+
+Dice [Mike Bostock](https://twitter.com/mbostock) que definamos el tamaño desde la conversión (aunque se podría hacer en el browser con transformaciones de D3). Hay que hacer brujería con los Shapefiles de INEGI: http://stackoverflow.com/questions/22081863/problems-converting-from-shape-to-topojson.  
+
+```bash
+➜  topojson --cartesian --height=480 --margin 20 --simplify --properties --out df_manzanas_pob4.simple.json -- df_manzanas_pob4.shp
+```
+
+625K sin variables
+992K con las vars CVEGEO, POB4
+
+**Referencias**
+* [Manual de cartografía geoestadística - INEGI](http://www.inegi.org.mx/geo/contenidos/geoestadistica/doc/manual_cartografia_censal.pdf)
+* [Diccionario de Datos del SCINCE - INEGI](http://www.inegi.org.mx/est/scince/scince2010.aspx?_file=/est/contenidos/Proyectos/ccpv/cpv2010/doc/diccionariodatosscince.pdf)  
+* [Problems converting from shape to topojson - Stackoverflow](http://stackoverflow.com/questions/22081863/problems-converting-from-shape-to-topojson) 
+
 ### 3. Presentación
 
-- Heatmaps
-- Choropleth
+WIP
