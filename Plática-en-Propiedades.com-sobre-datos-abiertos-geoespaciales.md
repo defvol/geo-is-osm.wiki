@@ -50,3 +50,8 @@ Haré un Zestimate rudimentario con:
 - Fuentes no oficiales
   - OpenStreetMap
   - Foursquare
+
+### Presentación
+
+- Heatmaps
+- Choropleth
