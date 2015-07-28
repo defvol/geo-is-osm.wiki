@@ -182,7 +182,9 @@ _Nota: Hay 63239 manzanas en el DF_
 
 ### 4. Agreguemos una capa social más dinámica
 
-4.1 Foursquare
+#### 4.1 Foursquare
+
+[¿Qué es foursquare?](https://foursquare.com/) 
 
 Explora el API en: https://developer.foursquare.com/docs/explore
 
@@ -203,4 +205,23 @@ Procesamos el JSON para formar un arreglo de coordenadas geográficas (lat,lng) 
 Visualización rápida de los 50 checkins y su concentración: https://rodowi.cartodb.com/tables/table_4sq_recent_latlng/map
 
 _Nota: uso [jq](http://stedolan.github.io/jq/manual/) para hacer operaciones sobre el JSON desde la línea de comandos._
+
+#### 4.2 ¿Cómo combinamos georefs con las bases que tenemos con el marco geoestadístico?
+
+Importamos a Postgres
+```bash
+gov=# COPY foursquare FROM '/geo-is-osm/demos/zillow/checkins.csv' DELIMITER ',' CSV;
+```
+
+Con [ST_Contains](http://postgis.net/docs/manual-1.4/ST_Contains.html) de PostGIS podemos validar que una geometría (p. ej. una manzana de INEGI) contiene otra geometría (p. ej. un checkin de foursquare):
+
+```sql
+SELECT cvegeo, COUNT(*) AS frec
+FROM (SELECT * FROM foursquare) AS f
+JOIN df_manzanas ON
+ST_Contains(geom, 
+  ST_GeomFromText('POINT(' || f.lng || ' ' || f.lat || ')', 4326)
+)
+GROUP BY cvegeo
+```
 
