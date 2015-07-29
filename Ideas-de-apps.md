@@ -4,3 +4,6 @@ Una aplicación para explorar barrios, ya sea para buscar lugar donde vivir o sa
 
 ### OSM rally
 Muchos puntos de interés de nuestras ciudades están marcados por el censo de INEGI, pero aún no en OpenStreetMap. Hagamos una app para encontrar lugares que se necesitan mapear!
+
+### Predecir el uso de programas de bicicleta compartida  
+Utilizando datos de uso histórico de las ecobici, podemos intentar predecir su uso.  
