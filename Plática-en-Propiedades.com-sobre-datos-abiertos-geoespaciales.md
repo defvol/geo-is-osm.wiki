@@ -138,7 +138,7 @@ Dice [Mike Bostock](https://twitter.com/mbostock) que definamos el tamaño desde
 625K sin variables
 992K con las vars CVEGEO, POB4
 
-[ver demos/d3/map.html](#)
+[ver demos/d3/map.html](https://github.com/rodowi/geo-is-osm/blob/master/demos/d3/map.html)
 
 **Referencias**
 * [Manual de cartografía geoestadística - INEGI](http://www.inegi.org.mx/geo/contenidos/geoestadistica/doc/manual_cartografia_censal.pdf)
