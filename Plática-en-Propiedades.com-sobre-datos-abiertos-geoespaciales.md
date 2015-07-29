@@ -182,7 +182,9 @@ GROUP BY cve_ent, cve_mun, cve_loc, ageb, manzana;
 ```
 
 Y se me olvidó el marco geoestadístico (que trae datos demográficos):
+```bash
 ➜ shp2pgsql -I -s 4326 df_manzanas.shp df_manzanas | psql -U georod -d gov
+```
 
 _Nota: Hay 63239 manzanas en el DF_
 
