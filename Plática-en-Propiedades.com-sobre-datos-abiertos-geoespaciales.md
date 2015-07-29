@@ -247,7 +247,7 @@ GROUP BY cvegeo
 
 ### 5. Conclusiones 
 
-Con diferentes fuentes de información oficiales y no oficiales podemos calcular la relevancia de una región de la ciudad para cierta población. Esto nos podría servir para calcular desde valor inmobiliario hasta generar mejor planeación urbana. 
+Con diferentes fuentes de información oficiales y no oficiales podemos calcular la relevancia de una región de la ciudad para cierta población, en una [función zestimate ficticia](https://github.com/rodowi/geo-is-osm/blob/master/demos/d3/choropleth.html#L65). Esto nos podría servir para calcular desde valor inmobiliario hasta generar mejor planeación urbana. 
 
 Estas mismas recetas pueden servir para incorporar otras fuentes como Twitter, precio de venta y renta de sitios de inmobiliarias, catastro, y OpenStreetMap. 
 
