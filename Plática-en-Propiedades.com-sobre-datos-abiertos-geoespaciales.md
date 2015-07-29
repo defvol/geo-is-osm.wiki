@@ -169,7 +169,7 @@ y de colores http://colorbrewer2.org
 
 _Nota: csvstat es parte de las herramientas del [csvkit](https://csvkit.readthedocs.org/), altamente recomendado!_  
 
-[ver demos/d3/choropleth.html](#)
+[ver demos/d3/choropleth.html](https://github.com/rodowi/geo-is-osm/blob/master/demos/d3/choropleth.html)
 
 Más capas: escuelas preescolar
 
