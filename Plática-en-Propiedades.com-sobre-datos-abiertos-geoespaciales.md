@@ -223,7 +223,7 @@ _Nota: uso [jq](http://stedolan.github.io/jq/manual/) para hacer operaciones sob
 
 Importamos a Postgres
 ```bash
-gov=# COPY foursquare FROM '/geo-is-osm/demos/zillow/4SQ_recent_latlng.csv' DELIMITER ',' CSV;
+gov=# COPY foursquare FROM '/geo-is-osm/data/4SQ_recent_latlng.csv' DELIMITER ',' CSV;
 ```
 
 Con [ST_Contains](http://postgis.net/docs/manual-1.4/ST_Contains.html) de PostGIS podemos validar que una geometría (p. ej. una manzana de INEGI) contiene otra geometría (p. ej. un checkin de foursquare):
