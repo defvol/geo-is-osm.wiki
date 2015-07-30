@@ -1,0 +1,11 @@
+### Título de charla
+
+Conoce las ciudades de la región con 10 ejemplos de código y visualizaciones
+
+### Descripción
+
+Con 10 ejemplos cortos de código (en 10 slides), de manera práctica y sencilla, mostraré visualizaciones para entender mejor la dinámica de las ciudades de nuestra región.
+
+Será una plática divertida, sin meterse mucho detalle al código, sólo resaltando la técnica principal para lograr el trabajo. Sin embargo todo el código y un tutorial estará disponible en mi cuenta de Github en github.com/rodowi para ser reutilizado para cualquier fin.
+
+Para generar los ejemplos, usaré los .osm files y tecnología como PostGIS, Python, QGIS, Mapbox Studio, CartoDB, y D3.
