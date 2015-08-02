@@ -9,3 +9,6 @@ GDAL
 PostGIS
 * [Algunos trucos de PostGIS de @rodowi](https://gist.github.com/rodowi/9966926)  
 
+Línea de comandos  
+* [Uso de la línea de comandos (sort, awk, cut) para filtrar GBs de datos de información de vuelos históricos](http://stat-computing.org/dataexpo/2009/unix-tools.html)  
+
