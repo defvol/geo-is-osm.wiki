@@ -6,8 +6,9 @@ GDAL
 * [Geo-Acordeón de GDAL/OGR](http://www.geocomuna.org/geo-acordeon/)  
 * [ogr2ogr cheatsheet](http://www.bostongis.com/PrinterFriendly.aspx?content_name=ogr_cheatsheet)  
 
-PostGIS
+Manejadores de Bases de Datos (DBMS)
 * [Algunos trucos de PostGIS de @rodowi](https://gist.github.com/rodowi/9966926)  
+* [Como armar rápidamente una base de datos con sqlite3](http://stat-computing.org/dataexpo/2009/sqlite.html)  
 
 Línea de comandos  
 * [Uso de la línea de comandos (sort, awk, cut) para filtrar GBs de datos de información de vuelos históricos](http://stat-computing.org/dataexpo/2009/unix-tools.html)  
