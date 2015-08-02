@@ -13,3 +13,5 @@ Manejadores de Bases de Datos (DBMS)
 Línea de comandos  
 * [Uso de la línea de comandos (sort, awk, cut) para filtrar GBs de datos de información de vuelos históricos](http://stat-computing.org/dataexpo/2009/unix-tools.html)  
 
+Python
+* [A gallery of interesting IPython Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks)  
