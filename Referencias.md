@@ -15,3 +15,6 @@ Línea de comandos
 
 Python
 * [A gallery of interesting IPython Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks)  
+
+Vector tiles  
+* [Build vector tilesets from large collections of GeoJSON features.](https://github.com/mapbox/tippecanoe)  
