@@ -26,3 +26,43 @@ CREATE EXTENSION
 osm=# SELECT PostGIS_Full_Version();
 ```
 
+### Importar OSM a PostGIS
+
+Con [Osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql) podemos importar con un comando los datos descargados de OSM.  
+
+```bash
+osm2pgsql --database osm --username georod mexico.osm
+```
+
+_Nota: la manera más rápida y sencilla de instalar osm2pgsql en OSX es con `brew install osm2pgsql --with-protobuf-c`._
+
+Validamos la estructura desde psql:
+```bash
+osm=# \d
+              List of relations
+ Schema |        Name        | Type  | Owner 
+--------+--------------------+-------+--------
+ public | geography_columns  | view  | rodowi
+ public | geometry_columns   | view  | rodowi
+ public | planet_osm_line    | table | georod
+ public | planet_osm_point   | table | georod
+ public | planet_osm_polygon | table | georod
+ public | planet_osm_roads   | table | georod
+ public | raster_columns     | view  | rodowi
+ public | raster_overviews   | view  | rodowi
+ public | spatial_ref_sys    | table | rodowi
+(9 rows)
+```
+
+Caminos y carreteras (planet_osm_roads) en QGIS: 
+![Caminos en OSM México](https://raw.githubusercontent.com/rodowi/geo-is-osm/master/images/osm-mexico-roads-qgis.png)
+
+Ahora podemos extraer información de la base de datos usando SQL, p. ej. enlistar las paradas de camión:
+```sql
+SELECT name, ST_AsText(ST_Transform(way, 4326)) 
+FROM planet_osm_point 
+WHERE highway='bus_stop' 
+ORDER BY name;
+```
+
+¿Qué es PBF? http://wiki.openstreetmap.org/wiki/PBF_Format
