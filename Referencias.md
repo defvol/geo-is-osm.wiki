@@ -7,6 +7,7 @@ GDAL
 * [ogr2ogr cheatsheet](http://www.bostongis.com/PrinterFriendly.aspx?content_name=ogr_cheatsheet)  
 
 Manejadores de Bases de Datos (DBMS)
+* [PostGIS/Installation - OpenStreetMap Wiki](http://wiki.openstreetmap.org/wiki/PostGIS/Installation#General)  
 * [Algunos trucos de PostGIS de @rodowi](https://gist.github.com/rodowi/9966926)  
 * [Como armar rápidamente una base de datos con sqlite3](http://stat-computing.org/dataexpo/2009/sqlite.html)  
 
