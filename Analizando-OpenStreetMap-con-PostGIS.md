@@ -65,4 +65,14 @@ WHERE highway='bus_stop'
 ORDER BY name;
 ```
 
-¿Qué es PBF? http://wiki.openstreetmap.org/wiki/PBF_Format
+### Herramientas para explorar los datos
+
+Además de sentencias SQL en Postgres, podemos utilizar las siguientes herramientas para visualizar o procesar los datos:  
+
+* [TileMill - Working with PostGIS](https://www.mapbox.com/tilemill/docs/guides/postgis-work/) 
+* [QGIS - PostGIS setup](http://docs.qgis.org/2.0/en/docs/training_manual/spatial_databases/spatial_functions.html?highlight=postgis)  
+
+### Otros temas
+
+* ¿Qué es PBF? http://wiki.openstreetmap.org/wiki/PBF_Format
+* [Imposm](http://imposm.org) para importar datos a PostgreSQL/PostGIS.
