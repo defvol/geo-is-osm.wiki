@@ -20,3 +20,6 @@ Procesamiento
 
 Visualización 
 * [OpenLayers 3](http://openlayers.org/en/v3.8.2/doc/tutorials/introduction.html)  
+
+Comunidades 
+* [The Spatial Community on slack](http://thespatialcommunity.com/)  
