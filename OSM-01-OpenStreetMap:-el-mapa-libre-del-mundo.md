@@ -41,6 +41,9 @@ Y flexible
   - https://www.mapbox.com
 - Podemos monitorear los cambios al mapa: http://wiki.openstreetmap.org/wiki/Planet.osm/diffs
 
+**TL;DR**  
+En lugar de depositar nuestros datos en sistemas de empresas privadas, podemos construir entre todos el mejor mapa libre del planeta.  
+
 **Referencias**: 
 - [Why the world needs OpenStreetMap](http://www.theguardian.com/technology/2014/jan/14/why-the-world-needs-openstreetmap)  
 
