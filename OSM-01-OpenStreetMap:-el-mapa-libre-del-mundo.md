@@ -47,6 +47,15 @@ En lugar de depositar nuestros datos en sistemas de empresas privadas, podemos c
 **Referencias**: 
 - [Why the world needs OpenStreetMap](http://www.theguardian.com/technology/2014/jan/14/why-the-world-needs-openstreetmap)  
 
----
+## ¿Qué puedo hacer?
 
-WIP
+1. Resolver el problema de ir de un lugar a otro con diferentes medios de transporte o diferentes heurísticas de viaje. Existen diferentes herramientas para hacer [ruteadores](http://wiki.openstreetmap.org/wiki/Routing#Libraries.2Fdevelopment_tools) y navegación multimodal.  
+2. Hacer mapas increíbles como los de [Stamen](http://stamen.com/maps).  
+3. Escribir tu propio geocodificador. P. ej. traducir "Unter den Linden 3” a una posición geográfica (Ejemplo, [Nominatim](http://wiki.openstreetmap.org/wiki/Nominatim)).  
+4. Analizar tu ciudad, p. ej. Entender el desarrollo urbano, o la proporción de ciclovías por región.    
+
+## Otras referencias
+
+- [MapGive - Learn to Map](mapgive.state.gov/learn-to-map)
+- [OpenStreetMap en el terremoto de Haití](https://vimeo.com/9182869)  
+
