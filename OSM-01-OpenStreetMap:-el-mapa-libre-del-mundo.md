@@ -4,7 +4,7 @@ OpenStreetMap es el mapa libre del mundo. Un mapa construido por usuarios de tod
 
 Surge en 2004 en UK como respuesta a la intención del Ordnance Survey de cobrar por la información.
 
-¿Recuerdan Encarta v.s. Wikipedia?
+_Nota: Piensa en Encarta v.s. Wikipedia_
 
 OpenStreetMap es una gran comunidad: 
 - [Ediciones de OSM en tiempo real](http://osmlab.github.io/show-me-the-way)  
