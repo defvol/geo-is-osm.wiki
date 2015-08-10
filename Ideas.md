@@ -7,3 +7,13 @@ Muchos puntos de interés de nuestras ciudades están marcados por el censo de I
 
 ### Predecir el uso de programas de bicicleta compartida  
 Utilizando datos de uso histórico de las ecobici, podemos intentar predecir su uso.  
+
+### Demos
+
+* [Uso de Osmium](http://wiki.openstreetmap.org/wiki/Osmium)  
+* [Uso de carto templates con datos de OSM](https://github.com/mapbox/osm-bright)  
+* [OSM in R](http://www.r-bloggers.com/open-street-maps)  
+
+### Validar ediciones con imágenes  
+
+* Se podrían usar imágenes de Mapillary para validar ediciones. [Ejemplo del uso del API de Mapillary](https://www.mapbox.com/mapbox.js/example/v1.0.0/images-from-mapillary/).  
