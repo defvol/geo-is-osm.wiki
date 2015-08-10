@@ -1,5 +1,7 @@
 _Estas notas parten de un taller impartido en [DevF](http://devf.mx/) en Junio pasado._  
 
+### Descarga una región de OSM
+
 Lo primero es [descargar parte del mapa](http://wiki.openstreetmap.org/wiki/Downloading_data) libre. La recomendación general es usar servidores de terceros para no generar demanda a los servidores de OSM.
 
 P. ej. de [Geofabrik](http://www.geofabrik.de/data/download.html) bajamos el [último snapshot de México](http://download.geofabrik.de/north-america/mexico.html); el mapa de México pesa 89MB en PBF!
