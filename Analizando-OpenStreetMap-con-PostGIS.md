@@ -2,7 +2,11 @@ _Estas notas parten de un taller impartido en [DevF](http://devf.mx/) en Junio p
 
 Lo primero es [descargar parte del mapa](http://wiki.openstreetmap.org/wiki/Downloading_data) libre. La recomendación general es usar servidores de terceros para no generar demanda a los servidores de OSM.
 
-P. ej. de [Geofabrik](http://www.geofabrik.de/data/download.html) bajamos el último snapshot de México: http://download.geofabrik.de/north-america/mexico.html; el mapa de México pesa 89MB en PBF!
+P. ej. de [Geofabrik](http://www.geofabrik.de/data/download.html) bajamos el [último snapshot de México](http://download.geofabrik.de/north-america/mexico.html); el mapa de México pesa 89MB en PBF!
+
+_¿Qué es PBF?_
+
+La estructura original de los archivos de OSM está diseñada en formato XML, lo cuál es algo pesado, comparado con formatos binarios. [PBF](http://wiki.openstreetmap.org/wiki/PBF_Format) presenta una alternativa a XML, mucho más compacto y eficiente.
 
 Ahora, teniendo Postgres y PostGIS instalado (ver [Referencias](https://github.com/rodowi/geo-is-osm/wiki/Referencias)) creamos una base de datos para almacenar los datos de OSM que acabamos de descargar.
 
