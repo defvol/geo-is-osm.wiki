@@ -252,3 +252,9 @@ Con diferentes fuentes de información oficiales y no oficiales podemos calcular
 Estas mismas recetas pueden servir para incorporar otras fuentes como Twitter, precio de venta y renta de sitios de inmobiliarias, catastro, y OpenStreetMap. 
 
 Checa las otras referencias de esta Wiki para darte más ideas.
+
+---
+
+### 5. UPDATES 
+
+Encontré un proyecto similar a lo mencionado aquí, se llama [Place I live](https://placeilive.com) que genera rankings de vecindarios.  
