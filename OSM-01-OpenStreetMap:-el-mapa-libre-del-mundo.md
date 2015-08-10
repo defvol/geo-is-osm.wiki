@@ -17,5 +17,33 @@ OpenStreetMap es una gran comunidad:
 [OpenStreetMap](http://www.openstreetmap.org)  
 [Learn OSM](http://learnosm.org/)  
 
+## ¿Por qué OpenStreetMap?
+
+Es libre  
+- "Free as in free speech, not free beer" - No es lo mismo gratuito que libre.
+  - http://wiki.openstreetmap.org/wiki/Google_Map_Maker
+  - http://wiki.openstreetmap.org/wiki/FAQ
+  - http://wiki.openstreetmap.org/wiki/Legal_FAQ  
+
+Sin prejuicio  
+- Empresas como Google sólo mapean donde hay negocio. Esto deja fuera a muchas regiones no desarrolladas.  
+
+Masivo
+- Lo editan en vivo usuarios de todo el mundo
+- Sólo se requiere un navegador
+- Una gran comunidad con muchas herramientas
+
+Y flexible
+- [Un sistema de etiquetas](http://wiki.openstreetmap.org/wiki/Map_Features) que nos permite entender mejor lo que está en el mapa, p. ej. cajeros sin cuota, [amenity=atm, fee=no]
+- [Ejemplo con overpass turbo](http://overpass-turbo.eu/s/aRq)  
+- Customización
+  - http://www.thunderforest.com
+  - https://www.mapbox.com
+- Podemos monitorear los cambios al mapa: http://wiki.openstreetmap.org/wiki/Planet.osm/diffs
+
+**Referencias**: 
+- [Why the world needs OpenStreetMap](http://www.theguardian.com/technology/2014/jan/14/why-the-world-needs-openstreetmap)  
+
+---
 
 WIP
