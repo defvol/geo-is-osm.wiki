@@ -1,10 +1,6 @@
 ### Descarga el mapa de México
 
-Para evitar saturar los servidores oficiales, descargamos el último snapshot de Geofabrik: 
-
-http://download.geofabrik.de/north-america/mexico.html
-
-El mapa de México pesa 89MB en PBF!
+Ve la entrada [Descarga una región de OSM](https://github.com/rodowi/geo-is-osm/wiki/Analizando-OpenStreetMap-con-PostGIS#descarga-una-regi%C3%B3n-de-osm).
 
 ### Importar OSM a Postgres usando [osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql)  
 
