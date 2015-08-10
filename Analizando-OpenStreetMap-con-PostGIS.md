@@ -2,7 +2,7 @@ _Estas notas parten de un taller impartido en [DevF](http://devf.mx/) en Junio p
 
 Lo primero es [descargar parte del mapa](http://wiki.openstreetmap.org/wiki/Downloading_data) libre. La recomendación general es usar servidores de terceros para no generar demanda a los servidores de OSM.
 
-P. ej. de [Geofabrik](http://www.geofabrik.de/data/download.html)  
+P. ej. de [Geofabrik](http://www.geofabrik.de/data/download.html) bajamos el último snapshot de México: http://download.geofabrik.de/north-america/mexico.html; el mapa de México pesa 89MB en PBF!
 
 Ahora, teniendo Postgres y PostGIS instalado (ver [Referencias](https://github.com/rodowi/geo-is-osm/wiki/Referencias)) creamos una base de datos para almacenar los datos de OSM que acabamos de descargar.
 
@@ -74,5 +74,4 @@ Además de sentencias SQL en Postgres, podemos utilizar las siguientes herramien
 
 ### Otros temas
 
-* ¿Qué es PBF? http://wiki.openstreetmap.org/wiki/PBF_Format
 * [Imposm](http://imposm.org) para importar datos a PostgreSQL/PostGIS.
