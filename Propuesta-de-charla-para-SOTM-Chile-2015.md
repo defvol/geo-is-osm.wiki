@@ -1,6 +1,6 @@
 ### Título de charla
 
-Conoce las ciudades de la región con 5 ejemplos de código y visualizaciones explorando OSM
+Conoce las ciudades de la región explorando OSM con código y visualizaciones
 
 ### Descripción
 
