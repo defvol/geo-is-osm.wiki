@@ -34,4 +34,18 @@ Primero hay que descargar los históricos de sudamérica. Lo más rápido es uti
 
 Para exportar la región de Santiago de Chile del continente, es necesario configurar un splitter.config con los siguientes datos: `santiago.osh.pbf BBOX -70.81,-33.60,-70.46,-33.25`.
 
+##### 3. Importar a Postgres
 
+Si utilizamos la [geobox](https://github.com/rodowi/geobox) ya existe un rol `vagrant` por lo tanto `sudo -u postgres createuser $USER` no será necesario. 
+
+##### 4. Hacer un GIF con todos los snapshots generados 
+
+Con las imágenes generadas por render-animation.py podemos hacer un GIF como el mostrado inicialmente.
+
+```bash
+✗ mogrify -format jpg *.png
+✗ mogrify -resize 50% *.jpg
+✗ convert -delay 25 -loop 0 *.jpg anim-jpgs.gif
+✗ gifsicle --colors 256 -O3 anim-jpgs.gif -o anim-jpgs-optim.gif
+```
+_Nota: para reducir el tamaño de 1.5M a 700K, transformo PNGs a JPGs y reduzco el tamaño en 50%._
