@@ -28,3 +28,10 @@ sudo apt-get install doxygen clang libgeos-dev libgeos++-dev libsparsehash-dev \
     subversion postgresql-contrib-9.1 python-dateutil
 ```
 
+##### 2. Preparar datos históricos de una región
+
+Primero hay que descargar los históricos de sudamérica. Lo más rápido es utilizar los del mismo MaZderMind de su [repositorio de continentes](http://osm.personalwerk.de/full-history-extracts/latest/continents/). El último _snapshot_ es del 20 de enero de 2015.
+
+Para exportar la región de Santiago de Chile del continente, es necesario configurar un splitter.config con los siguientes datos: `santiago.osh.pbf BBOX -70.81,-33.60,-70.46,-33.25`.
+
+
