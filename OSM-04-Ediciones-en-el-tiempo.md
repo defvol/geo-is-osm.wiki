@@ -15,3 +15,16 @@ En este tutorial generaré un GIF histórico de las ediciones de OpenStreetMap m
 ### Todo en una caja: osm-history-render
 
 [@MaZderMind](https://github.com/MaZderMind) desarrolló una serie de herramientas para automatizar el flujo de trabajo con las herramientas mencionadas anteriormente. Con [osm-history-renderer](https://github.com/MaZderMind/osm-history-renderer) puedes importar datos históricos a Postgres y generar imágenes de una región particular en algún momento del tiempo.
+
+El tutorial de [osm-history-renderer](https://github.com/MaZderMind/osm-history-renderer/blob/master/TUTORIAL.md) es bastante claro y bueno. Sólo haré un par de observaciones para resolver problemas en el proceso.
+
+*Nota: asumiré que estamos usando una máquina con las características de la [geobox](https://github.com/rodowi/geobox).*
+
+##### 1. Instalar dependencias que no tiene la [geobox](https://github.com/rodowi/geobox).
+
+```bash
+sudo apt-get update
+sudo apt-get install doxygen clang libgeos-dev libgeos++-dev libsparsehash-dev \
+    subversion postgresql-contrib-9.1 python-dateutil
+```
+
