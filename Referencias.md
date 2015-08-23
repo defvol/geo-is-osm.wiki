@@ -1,25 +1,25 @@
 
-Intros
+## Intros
 * [mapschool - a free introduction to geo](http://mapschool.io/) 
 
-GDAL
+## GDAL
 * [Geo-Acordeón de GDAL/OGR](http://www.geocomuna.org/geo-acordeon/)  
 * [ogr2ogr cheatsheet](http://www.bostongis.com/PrinterFriendly.aspx?content_name=ogr_cheatsheet)  
 
-Manejadores de Bases de Datos (DBMS)
+## Manejadores de Bases de Datos (DBMS)
 * [PostGIS/Installation - OpenStreetMap Wiki](http://wiki.openstreetmap.org/wiki/PostGIS/Installation#General)  
 * [Algunos trucos de PostGIS de @rodowi](https://gist.github.com/rodowi/9966926)  
 * [Como armar rápidamente una base de datos con sqlite3](http://stat-computing.org/dataexpo/2009/sqlite.html)  
 
-Código
+## Código
 * [A gallery of interesting IPython Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks)  
 
-Procesamiento  
+## Procesamiento  
 * [Uso de la línea de comandos (sort, awk, cut) para filtrar GBs de datos de información de vuelos históricos](http://stat-computing.org/dataexpo/2009/unix-tools.html)  
 * [Build vector tilesets from large collections of GeoJSON features.](https://github.com/mapbox/tippecanoe)  
 
-Visualización 
+## Visualización 
 * [OpenLayers 3](http://openlayers.org/en/v3.8.2/doc/tutorials/introduction.html)  
 
-Comunidades 
+## Comunidades 
 * [The Spatial Community on slack](http://thespatialcommunity.com/)  
