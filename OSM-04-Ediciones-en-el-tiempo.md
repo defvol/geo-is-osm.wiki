@@ -10,6 +10,7 @@ En este tutorial generaré un GIF histórico de las ediciones de OpenStreetMap m
 - [Osmium](https://github.com/osmcode/osmium-tool): Conjunto de librerías y utilerías para trabajar con datos de OSM, p. ej. recortar los archivos osm por tiempo y región. 
 - [Postgres/PostGIS](https://github.com/rodowi/geo-is-osm/wiki/Referencias#manejadores-de-bases-de-datos-dbms): Un DBMS con capacidades geoespaciales para importar, filtrar, y extraer los datos de OSM.
 - [Mapnik](http://wiki.openstreetmap.org/wiki/Mapnik): La librería para generar mapas.
+- [Hojas de estilos para mapas](https://github.com/openstreetmap/mapnik-stylesheets): Las hojas de estilo oficiales están siendo reemplazadas por [CartoCSS](https://github.com/gravitystorm/openstreetmap-carto).
 
 ### Todo en una caja: osm-history-render
 
