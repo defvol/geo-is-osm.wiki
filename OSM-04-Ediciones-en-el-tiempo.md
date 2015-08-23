@@ -1,4 +1,8 @@
-Aquí describo mi experiencia en el proceso de generar animaciones de las ediciones históricas de OpenStreetMap. Un ejemplo muy bueno es [esta animación que hizo Mapbox de los primeros 10 años de OpenStreetMap](https://www.mapbox.com/ten-years-openstreetmap/). En este tutorial generaré un GIF histórico de las ediciones de OpenStreetMap mes a mes de Santiago de Chile para [State of the Map LatAm 2015](http://sotm.openstreetmap.cl/).
+Aquí describo mi experiencia en el proceso de generar animaciones de las ediciones históricas de OpenStreetMap. Un ejemplo muy bueno es [esta animación que hizo Mapbox de los primeros 10 años de OpenStreetMap](https://www.mapbox.com/ten-years-openstreetmap/). 
+
+En este tutorial generaré un GIF histórico de las ediciones de OpenStreetMap mes a mes de Santiago de Chile para [State of the Map LatAm 2015](http://sotm.openstreetmap.cl/).
+
+![Ediciones de OSM en Santiago de Chile](https://raw.githubusercontent.com/rodowi/geo-is-osm/863d36b2b80cad401ef294c5fb15765dd389c475/images/osm-santiago-2007-2015.gif) 
 
 ¿Qué necesitamos?
 - [Datos históricos](http://wiki.openstreetmap.org/wiki/Planet.osm/full): En planet.openstreetmap.org encuentras históricos de los planet files.
