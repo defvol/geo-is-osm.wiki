@@ -19,6 +19,11 @@
 * [Uso de la línea de comandos (sort, awk, cut) para filtrar GBs de datos de información de vuelos históricos](http://stat-computing.org/dataexpo/2009/unix-tools.html)  
 * [Build vector tilesets from large collections of GeoJSON features.](https://github.com/mapbox/tippecanoe)  
 
+## Estilo
+- [Rendering OpenStreetMap Data using Mapnik](http://www.slideshare.net/jones139/rendering-openstreetmap-data-using-mapnik)  
+- [CartoCSS ✍ stylesheets for maps](http://www.macwright.org/presentations/carto-foss4g/)  
+- [Carto Documentation](https://github.com/mapbox/carto/blob/master/docs/latest.md)  
+
 ## Visualización 
 * [OpenLayers 3](http://openlayers.org/en/v3.8.2/doc/tutorials/introduction.html)  
 
