@@ -50,6 +50,22 @@ Agregando un world.mml como el mostrado en [demos/cartocss/world.mml](https://gi
 
 En cambio, Mapnik utiliza XML, lo cual lo hace algo más complicado, extenso y repetitivo como se puede ver en [demos/cartocss/world.xml](https://github.com/rodowi/geo-is-osm/blob/master/demos/cartocss/world.xml).
 
+##### ¿Cómo generamos el mapa entonces?
+
+Traducimos el CartoCSS a un XML para Mapnik:
+
+```bash
+carto world.mml > world.xml
+```
+
+Generamos una imagen a partir de este XML:
+
+```bash
+nik2img.py world.xml world.png
+```
+
+_Nota: Encontrarás más detalle sobre la ejecución de los comandos y los demos en el README.md de [demos/cartocss](https://github.com/rodowi/geo-is-osm/tree/master/demos/cartocss)._
+
 ### Algunas referencias 
 - [Rendering OpenStreetMap Data using Mapnik](http://www.slideshare.net/jones139/rendering-openstreetmap-data-using-mapnik)  
 - [CartoCSS ✍ stylesheets for maps](http://www.macwright.org/presentations/carto-foss4g/)  
