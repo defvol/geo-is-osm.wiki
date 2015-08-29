@@ -17,6 +17,17 @@ El equipo de [Mapbox](https://www.mapbox.com/) creó una herramienta llamada [Ti
 
 Al final del tutorial, regresaremos a esta herramienta. Por lo pronto trabajaremos con las piezas aisladas para entender cada parte del flujo de trabajo.
 
+### Primeros mapas con CartoCSS y Mapnik
+
+_Nota: asumiré que estamos usando una máquina con las características de la geobox._
+
+Si no has instalado [CartoCSS](https://github.com/mapbox/carto):
+```bash
+npm install -g carto
+```
+
+_Nota: En [demos/cartocss](https://github.com/rodowi/geo-is-osm/tree/master/demos/cartocss) encontrarás el código y las instrucciones para correr los demos de este tutorial._
+
 ### Algunas referencias 
 - [Rendering OpenStreetMap Data using Mapnik](http://www.slideshare.net/jones139/rendering-openstreetmap-data-using-mapnik)  
 - [CartoCSS ✍ stylesheets for maps](http://www.macwright.org/presentations/carto-foss4g/)  
