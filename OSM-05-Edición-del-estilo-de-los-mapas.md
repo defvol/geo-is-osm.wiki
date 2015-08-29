@@ -108,8 +108,6 @@ Archivo completo en [demos/cartocss/roads+buildings.mml](https://raw.githubuserc
 Es importante tener como referencia los features y etiquetas para identificar los atributos a modificar. La referencia es la Wiki de OSM en [Map Features](https://wiki.openstreetmap.org/wiki/Map_Features#Building).
 
 ### Algunas referencias 
-- [Rendering OpenStreetMap Data using Mapnik](http://www.slideshare.net/jones139/rendering-openstreetmap-data-using-mapnik)  
-- [CartoCSS ✍ stylesheets for maps](http://www.macwright.org/presentations/carto-foss4g/)  
-- [Map Features - OpenStreetMap](https://wiki.openstreetmap.org/wiki/Map_Features)  
-- [Carto Documentation](https://github.com/mapbox/carto/blob/master/docs/latest.md)  
-- [boundingbox.info](http://boundingbox.info/)  
+- [Sobre estilo en mapas](https://github.com/rodowi/geo-is-osm/wiki/Referencias#estilo)  
+- [Map Features - OpenStreetMap](https://github.com/rodowi/geo-is-osm/wiki/Referencias#openstreetmap)  
+- [Herramientas](https://github.com/rodowi/geo-is-osm/wiki/Referencias#herramientas)  
