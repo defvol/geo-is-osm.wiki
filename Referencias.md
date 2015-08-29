@@ -32,3 +32,6 @@
 
 ## Comunidades 
 * [The Spatial Community on slack](http://thespatialcommunity.com/)  
+
+## Herramientas  
+- [boundingbox.info](http://boundingbox.info/)  
