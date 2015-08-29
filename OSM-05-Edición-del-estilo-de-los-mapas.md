@@ -133,7 +133,7 @@ Ver [UsingCustomFonts de Mapnik](https://github.com/mapnik/mapnik/wiki/UsingCust
 
 ### Mapas viales con [HighRoad](https://github.com/migurski/HighRoad)
 
-##### 1. Descargamos el archivo OSM de Santiago, Chile.
+##### 1. Descargamos e importamos el archivo OSM de Santiago, Chile a Postgres
 
 ```bash
 wget https://s3.amazonaws.com/metro-extracts.mapzen.com/santiago_chile.osm.bz2
@@ -141,6 +141,17 @@ bunzip2 santiago_chile.osm.bz2
 ```
 
 _Nota: asumo que ya tienes una base en Postgres lista para importar datos de OSM, si no, revisa [wiki/OSM-02-Analizando-OpenStreetMap-con-PostGIS](https://github.com/rodowi/geo-is-osm/wiki/OSM-02-Analizando-OpenStreetMap-con-PostGIS)._  
+
+Durante el proceso me topé con el error `Couldn't open style file '/usr/share/default.style'` usando la geobox. Lo solucioné descargando el default.style y depositándolo en la ubicación default de osm2pgsql. También se puede especificar una ruta explícita para el estilo con `-S`:
+
+```bash
+sudo wget https://raw.githubusercontent.com/openstreetmap/osm2pgsql/master/default.style -P /usr/share 
+osm2pgsql --database osm --hstore santiago_chile/santiago_chile.osm
+```
+
+Si surge el problema de 'nocolumn' se debe a que osm2pgsql no está al día. Ver https://github.com/openstreetmap/osm2pgsql/commits/master/default.style y https://github.com/rodowi/geobox/issues/13.
+
+Revisa [Osm2pgsql#Import_style en la Wiki de OSM](http://wiki.openstreetmap.org/wiki/Osm2pgsql#Import_style) para mayor información. Se resuelve utilizando [un default.style más viejo](https://github.com/openstreetmap/osm2pgsql/commit/8e8bbaab21ad6e5280e6c4936a957b147dafeef1#diff-1c6d1329105f82f6e02361cb03a7d0aa).
 
 ### Algunas referencias 
 - [Sobre estilo en mapas](https://github.com/rodowi/geo-is-osm/wiki/Referencias#estilo)  
