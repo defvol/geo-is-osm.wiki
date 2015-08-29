@@ -1,7 +1,8 @@
 _WIP_
 
-**Inspiración**
-- http://mapstack.stamen.com
+Una de las cosas que más me sorprenden de la comunidad de OpenStreetMap es la creatividad y calidad de diseño que tienen para desarrollar mapas. Por ejemplo, ver los [mapas de Stamen](http://mapstack.stamen.com).
+
+En este tutorial exploraré el proceso de generación de mapas con estilo propio, desde las piezas que generan este flujo de trabajo, hasta herramientas más completas que integran todo el proceso.
 
 **Herramientas** 
 - [CartoCSS](http://wiki.openstreetmap.org/wiki/CartoCSS)
