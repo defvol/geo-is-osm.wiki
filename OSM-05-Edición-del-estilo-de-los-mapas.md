@@ -28,6 +28,51 @@ npm install -g carto
 
 _Nota: En [demos/cartocss](https://github.com/rodowi/geo-is-osm/tree/master/demos/cartocss) encontrarás el código y las instrucciones para correr los demos de este tutorial._
 
+##### ¿Cómo es el "Hola mundo!"?
+
+En CartoCSS:
+
+```cartocss
+Map { background-color: #99b3cc;}
+
+@land: #f0f1eb;
+
+#world {
+    line-color: black;
+    line-width: 1;
+    polygon-fill: @land;
+    [ISO_A2='MX'] {
+        polygon-fill: darken(@land, 10%);
+    }
+}
+```
+
+```json
+{
+  "Layer": [
+    {
+      "Datasource": {
+        "file": "ne_10m_admin_0_countries/ne_10m_admin_0_countries.shp",
+        "srid": "4326",
+        "type": "shape"
+      },
+      "extent": [-180, -90, 180, 90],
+      "geometry": "polygon",
+      "id": "world",
+      "name": "world",
+      "srs": "+proj=longlat +ellps=WGS84 +datum=WGS84 +no_defs"
+    }
+  ],
+  "Stylesheet": [
+    "world.mss"
+  ],
+  "format": "png",
+  "name": "Hola mundo!"
+}
+```
+
+En Mapnik, algo más complicado como se puede ver en [demos/cartocss/world.xml](https://github.com/rodowi/geo-is-osm/blob/master/demos/cartocss/world.xml).
+
 ### Algunas referencias 
 - [Rendering OpenStreetMap Data using Mapnik](http://www.slideshare.net/jones139/rendering-openstreetmap-data-using-mapnik)  
 - [CartoCSS ✍ stylesheets for maps](http://www.macwright.org/presentations/carto-foss4g/)  
