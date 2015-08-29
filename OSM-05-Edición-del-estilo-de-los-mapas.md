@@ -131,6 +131,17 @@ python -c "from mapnik import FontEngine as e;print '\n'.join(e.instance().face_
 
 Ver [UsingCustomFonts de Mapnik](https://github.com/mapnik/mapnik/wiki/UsingCustomFonts).
 
+### Mapas viales con [HighRoad](https://github.com/migurski/HighRoad)
+
+##### 1. Descargamos el archivo OSM de Santiago, Chile.
+
+```bash
+wget https://s3.amazonaws.com/metro-extracts.mapzen.com/santiago_chile.osm.bz2
+bunzip2 santiago_chile.osm.bz2
+```
+
+_Nota: asumo que ya tienes una base en Postgres lista para importar datos de OSM, si no, revisa [wiki/OSM-02-Analizando-OpenStreetMap-con-PostGIS](https://github.com/rodowi/geo-is-osm/wiki/OSM-02-Analizando-OpenStreetMap-con-PostGIS)._  
+
 ### Algunas referencias 
 - [Sobre estilo en mapas](https://github.com/rodowi/geo-is-osm/wiki/Referencias#estilo)  
 - [Map Features - OpenStreetMap](https://github.com/rodowi/geo-is-osm/wiki/Referencias#openstreetmap)  
