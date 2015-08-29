@@ -74,9 +74,36 @@ Pero bueno en general, tanto en Mapnik como CartoCSS, podemos integrar varias ca
 
 Los [extractos de Mapzen](https://mapzen.com/data/metro-extracts) son una buena fuente para probar con diferentes capas de OSM.
 
-P. ej. edificios y calles para ver la mancha urbana
+P. ej. edificios y calles.
 
-**TODO: agregar imagen y liga al código**
+Versión cortada del código:
+```json
+"Layer": [
+  {
+    "Datasource": {
+      "file": "santiago_chile/santiago_chile_osm_roads.shp",
+    },
+    "geometry": "linestring",
+    "id": "roads",
+  },
+  {
+    "Datasource": {
+      "file": "santiago_chile/santiago_chile_osm_buildings.shp",
+    },
+    "geometry": "polygon",
+    "id": "buildings",
+  }
+],
+"Stylesheet": [
+  "roads.mss",
+  "buildings.mss"
+]
+```
+
+Archivo completo en [demos/cartocss/roads+buildings.mml](https://raw.githubusercontent.com/rodowi/geo-is-osm/master/demos/cartocss/roads%2Bbuildings.mml)
+
+![Edificios y calles](https://raw.githubusercontent.com/rodowi/geo-is-osm/master/demos/cartocss/roads%2Bbuildings.png)
+
 
 Es importante tener como referencia los features y etiquetas para identificar los atributos a modificar. La referencia es la Wiki de OSM en [Map Features](https://wiki.openstreetmap.org/wiki/Map_Features#Building).
 
