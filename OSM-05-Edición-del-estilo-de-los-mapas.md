@@ -11,5 +11,11 @@ En este tutorial exploraré el proceso de generación de mapas con estilo propio
 
 _Nota: Como mencioné en el tutorial anterior, mi recomendación es cargar la máquina virtual [rodowi/geobox](https://github.com/rodowi/geobox) para trabajar en un ambiente con todas las herramientas instaladas._
 
+### Todo en una caja: Tilemill
+
+El equipo de [Mapbox](https://www.mapbox.com/) creó una herramienta llamada [Tilemill](https://github.com/mapbox/tilemill) que facilita y automatiza el proceso de generación de estilos y tiles personalizados de una manera intuitiva.
+
+Al final del tutorial, regresaremos a esta herramienta. Por lo pronto trabajaremos con las piezas aisladas para entender cada parte del flujo de trabajo.
+
 ### Algunas referencias 
 - [Rendering OpenStreetMap Data using Mapnik](http://www.slideshare.net/jones139/rendering-openstreetmap-data-using-mapnik)
