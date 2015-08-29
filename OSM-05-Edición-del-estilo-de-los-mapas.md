@@ -66,6 +66,20 @@ nik2img.py world.xml world.png
 
 _Nota: Encontrarás más detalle sobre la ejecución de los comandos y los demos en el README.md de [demos/cartocss](https://github.com/rodowi/geo-is-osm/tree/master/demos/cartocss)._
 
+##### Capas y estilos
+
+Simplemente con echarle un ojo a la [documentación introductoria de CartoCSS](https://github.com/mapbox/carto) queda clara la superioridad contra los XML. Estamos hablando de menos etiquetas, estilos anidados, variables, etc.
+
+Pero bueno en general, tanto en Mapnik como CartoCSS, podemos integrar varias capas de información para hacer mapas más completos.
+
+Los [extractos de Mapzen](https://mapzen.com/data/metro-extracts) son una buena fuente para probar con diferentes capas de OSM.
+
+P. ej. edificios y calles para ver la mancha urbana
+
+**TODO: agregar imagen y liga al código**
+
+Es importante tener como referencia los features y etiquetas para identificar los atributos a modificar. La referencia es la Wiki de OSM en [Map Features](https://wiki.openstreetmap.org/wiki/Map_Features#Building).
+
 ### Algunas referencias 
 - [Rendering OpenStreetMap Data using Mapnik](http://www.slideshare.net/jones139/rendering-openstreetmap-data-using-mapnik)  
 - [CartoCSS ✍ stylesheets for maps](http://www.macwright.org/presentations/carto-foss4g/)  
