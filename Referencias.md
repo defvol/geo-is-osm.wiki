@@ -3,6 +3,9 @@
 * [mapschool - a free introduction to geo](http://mapschool.io/) 
 * [SRID](https://en.wikipedia.org/wiki/SRID)
 
+## OpenStreetMap  
+- [Map Features - OpenStreetMap](https://wiki.openstreetmap.org/wiki/Map_Features)  
+
 ## GDAL
 * [Geo-Acordeón de GDAL/OGR](http://www.geocomuna.org/geo-acordeon/)  
 * [ogr2ogr cheatsheet](http://www.bostongis.com/PrinterFriendly.aspx?content_name=ogr_cheatsheet)  
