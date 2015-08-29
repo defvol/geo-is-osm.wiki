@@ -83,3 +83,4 @@ Es importante tener como referencia los features y etiquetas para identificar lo
 ### Algunas referencias 
 - [Rendering OpenStreetMap Data using Mapnik](http://www.slideshare.net/jones139/rendering-openstreetmap-data-using-mapnik)  
 - [CartoCSS ✍ stylesheets for maps](http://www.macwright.org/presentations/carto-foss4g/)  
+- [Map Features - OpenStreetMap](https://wiki.openstreetmap.org/wiki/Map_Features)
