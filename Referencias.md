@@ -1,6 +1,7 @@
 
 ## Intros
 * [mapschool - a free introduction to geo](http://mapschool.io/) 
+* [SRID](https://en.wikipedia.org/wiki/SRID)
 
 ## GDAL
 * [Geo-Acordeón de GDAL/OGR](http://www.geocomuna.org/geo-acordeon/)  
