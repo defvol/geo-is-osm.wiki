@@ -46,32 +46,9 @@ Map { background-color: #99b3cc;}
     }
 }
 ```
+Agregando un world.mml como el mostrado en [demos/cartocss/world.mml](https://github.com/rodowi/geo-is-osm/blob/master/demos/cartocss/world.mml).
 
-```json
-{
-  "Layer": [
-    {
-      "Datasource": {
-        "file": "ne_10m_admin_0_countries/ne_10m_admin_0_countries.shp",
-        "srid": "4326",
-        "type": "shape"
-      },
-      "extent": [-180, -90, 180, 90],
-      "geometry": "polygon",
-      "id": "world",
-      "name": "world",
-      "srs": "+proj=longlat +ellps=WGS84 +datum=WGS84 +no_defs"
-    }
-  ],
-  "Stylesheet": [
-    "world.mss"
-  ],
-  "format": "png",
-  "name": "Hola mundo!"
-}
-```
-
-En Mapnik, algo más complicado como se puede ver en [demos/cartocss/world.xml](https://github.com/rodowi/geo-is-osm/blob/master/demos/cartocss/world.xml).
+En cambio, Mapnik utiliza XML, lo cual lo hace algo más complicado, extenso y repetitivo como se puede ver en [demos/cartocss/world.xml](https://github.com/rodowi/geo-is-osm/blob/master/demos/cartocss/world.xml).
 
 ### Algunas referencias 
 - [Rendering OpenStreetMap Data using Mapnik](http://www.slideshare.net/jones139/rendering-openstreetmap-data-using-mapnik)  
