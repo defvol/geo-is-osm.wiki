@@ -4,8 +4,12 @@ En este tutorial exploraré el proceso de generación de mapas con estilo propio
 
 **TODO: agregar imagen**
 
-**Herramientas** 
-- [CartoCSS](http://wiki.openstreetmap.org/wiki/CartoCSS)
+### ¿Qué necesitamos?
+- [Mapnik](http://wiki.openstreetmap.org/wiki/Mapnik): La librería para generar mapas.
+- [CartoCSS](http://wiki.openstreetmap.org/wiki/CartoCSS): Un pre-procesador que permite generar complejos XML de Mapnik escribiendo código similar a CSS.
+- [Extractos de OSM](https://mapzen.com/data/metro-extracts): La gente de Mapzen hace disponible extractos de muchas ciudades del mundo, lo cual es muy conveniente para descargar datos de manera rápida sin tener que pasar por el proceso de bajar archivos OSM completos y hacer cortes y filtros con diferentes herramientas.
+
+_Nota: Como mencioné en el tutorial anterior, mi recomendación es cargar la máquina virtual [rodowi/geobox](https://github.com/rodowi/geobox) para trabajar en un ambiente con todas las herramientas instaladas._
 
 **Estilos libres**  
 - http://maps.stamen.com
