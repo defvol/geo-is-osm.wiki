@@ -112,3 +112,4 @@ Es importante tener como referencia los features y etiquetas para identificar lo
 - [CartoCSS ✍ stylesheets for maps](http://www.macwright.org/presentations/carto-foss4g/)  
 - [Map Features - OpenStreetMap](https://wiki.openstreetmap.org/wiki/Map_Features)  
 - [Carto Documentation](https://github.com/mapbox/carto/blob/master/docs/latest.md)  
+- [boundingbox.info](http://boundingbox.info/)  
