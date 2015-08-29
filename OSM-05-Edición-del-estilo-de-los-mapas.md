@@ -104,8 +104,32 @@ Archivo completo en [demos/cartocss/roads+buildings.mml](https://raw.githubuserc
 
 ![Edificios y calles](https://raw.githubusercontent.com/rodowi/geo-is-osm/master/demos/cartocss/roads%2Bbuildings.png)
 
-
 Es importante tener como referencia los features y etiquetas para identificar los atributos a modificar. La referencia es la Wiki de OSM en [Map Features](https://wiki.openstreetmap.org/wiki/Map_Features#Building).
+
+##### Tipografías y etiquetas
+
+Para agregar textos basta con definir los atributos 'text-' y encontrar la propiedad que tiene el texto, en el caso de los extractos de Mapzen es 'name'. Para mejorar la lectura de los textos es muy útil la propiedad 'text-halo-fill' que genera un blur alrededor del texto y el z-index.
+
+```cartocss
+#roads[type='motorway']::z1 {
+  text-name: [name];
+  text-face-name: 'DejaVu Sans Condensed';
+  text-size: 11;
+  text-fill: white;
+  text-halo-fill: fadeout(black, 30%);
+  text-halo-radius: 2.5;
+}
+```
+
+Si mapnik arroja error de que no encontró la tipografía (font) 
+
+Identifica la ruta a las tipografías y las que están registradas en Mapnik:
+```bash
+python -c "import mapnik;print mapnik.fontscollectionpath"
+python -c "from mapnik import FontEngine as e;print '\n'.join(e.instance().face_names())"
+```
+
+Ver [UsingCustomFonts de Mapnik](https://github.com/mapnik/mapnik/wiki/UsingCustomFonts).
 
 ### Algunas referencias 
 - [Sobre estilo en mapas](https://github.com/rodowi/geo-is-osm/wiki/Referencias#estilo)  
