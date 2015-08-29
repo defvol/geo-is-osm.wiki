@@ -11,8 +11,5 @@ En este tutorial exploraré el proceso de generación de mapas con estilo propio
 
 _Nota: Como mencioné en el tutorial anterior, mi recomendación es cargar la máquina virtual [rodowi/geobox](https://github.com/rodowi/geobox) para trabajar en un ambiente con todas las herramientas instaladas._
 
-**Estilos libres**  
-- http://maps.stamen.com
-
-**Referencias** 
+### Algunas referencias 
 - [Rendering OpenStreetMap Data using Mapnik](http://www.slideshare.net/jones139/rendering-openstreetmap-data-using-mapnik)
