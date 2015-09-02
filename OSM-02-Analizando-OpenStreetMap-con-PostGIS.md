@@ -30,6 +30,11 @@ CREATE EXTENSION
 osm=# SELECT PostGIS_Full_Version();
 ```
 
+o desde fuera:
+```bash
+% sudo -u postgres psql -d gis -c 'CREATE EXTENSION postgis; CREATE EXTENSION hstore;'
+```
+
 ### Importar OSM a PostGIS
 
 Con [Osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql) podemos importar con un comando los datos descargados de OSM.  
