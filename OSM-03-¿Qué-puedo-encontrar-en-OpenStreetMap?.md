@@ -1,6 +1,6 @@
 ### Descarga el mapa de México
 
-Ve la entrada [Descarga una región de OSM](https://github.com/rodowi/geo-is-osm/wiki/Analizando-OpenStreetMap-con-PostGIS#descarga-una-regi%C3%B3n-de-osm).
+Ve la entrada [Descarga una región de OSM](https://github.com/rodowi/geo-is-osm/wiki/OSM-02-Analizando-OpenStreetMap-con-PostGIS#descarga-una-regi%C3%B3n-de-osm).
 
 ### Importar OSM a Postgres usando [osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql)  
 
