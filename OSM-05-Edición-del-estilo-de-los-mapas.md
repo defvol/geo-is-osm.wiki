@@ -184,7 +184,7 @@ python mapnik-render.py
 
 ![DF high roads at zoom 12](https://raw.githubusercontent.com/rodowi/geo-is-osm/master/images/highroads-df-z12.png)
 
-El script utiliza [Cascadenik](https://github.com/mapnik/Cascadenik/wiki/Cascadenik) un preprocesador similar a CartoCSS. Para revisar las diferencias entre ambos ve a la [wiki de carto](https://github.com/mapbox/carto/wiki/Differences-With-Cascadenik). Es probable que requieras instalar dependencias con `pip install` como pyproj, Pyllow, ModestMap, y [Cascadenik](https://github.com/mapnik/Cascadenik/blob/master/INSTALL.md). También tendrás que actualizar las credenciales de acceso a Postgres en el style.mml.
+El script utiliza [Cascadenik](https://github.com/mapnik/Cascadenik/wiki/Cascadenik) un preprocesador similar a CartoCSS. Para revisar las diferencias entre ambos ve a la [wiki de carto](https://github.com/mapbox/carto/wiki/Differences-With-Cascadenik). Es probable que requieras instalar dependencias con `pip install` como pyproj, [Pyllow](http://stackoverflow.com/questions/8863917/importerror-no-module-named-pil), ModestMap, y [Cascadenik](https://github.com/mapnik/Cascadenik/blob/master/INSTALL.md). También tendrás que actualizar las credenciales de acceso a Postgres en el style.mml.
 
 ### Algunas referencias 
 - [Sobre estilo en mapas](https://github.com/rodowi/geo-is-osm/wiki/Referencias#estilo)  
