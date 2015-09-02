@@ -2,14 +2,6 @@
 
 Ve la entrada [Descarga una región de OSM](https://github.com/rodowi/geo-is-osm/wiki/OSM-02-Analizando-OpenStreetMap-con-PostGIS#descarga-una-regi%C3%B3n-de-osm).
 
-### Importar OSM a Postgres usando [osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql)  
-
-```
-osm2pgsql --database osm --username georod --hstore mexico-latest.osm.pbf
-```
-
-Nota: por _default_ importará con proyección SRS 900913 (Spherical Mercator)
-
 ### Crea una base de datos con PostGIS
 
 ```
@@ -17,7 +9,17 @@ createdb --encoding=UTF8 --owner=georod osm
 psql -d osm -c 'CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology; CREATE EXTENSION hstore;'  
 ```
 
+### Importar OSM a Postgres usando [osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql)  
+
+```
+osm2pgsql --database osm --username georod --hstore mexico-latest.osm.pbf
+```
+
+_Nota: por default importará con proyección SRS 900913 (Spherical Mercator)._
+
 _Nota: el parámetro hstore es muy recomendable, ya que integra tags en una columna de tipo hstore, que es similar a los diccionarios de python. Esto te permite hacer mejores queries y buscar etiquetas no tan comunes. Para mayor información ve a [la documentación de osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql#hstore)._
+
+
 
 ### ¿Qué puedo encontrar en OpenStreetMap?  
 
