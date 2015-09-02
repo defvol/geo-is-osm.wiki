@@ -179,6 +179,7 @@ defaults = {
 Y corre el script:
 
 ```bash
+cascadenik-compile.py style.mml style.xml 
 python mapnik-render.py
 ```
 
