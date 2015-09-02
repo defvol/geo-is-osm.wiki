@@ -133,11 +133,11 @@ Ver [UsingCustomFonts de Mapnik](https://github.com/mapnik/mapnik/wiki/UsingCust
 
 ### Mapas viales con [HighRoad](https://github.com/migurski/HighRoad)
 
-##### 1. Descargamos e importamos el archivo OSM de Santiago, Chile a Postgres
+##### 1. Descargamos e importamos el archivo OSM de México a Postgres
 
 ```bash
-wget https://s3.amazonaws.com/metro-extracts.mapzen.com/santiago_chile.osm.bz2
-bunzip2 santiago_chile.osm.bz2
+wget -O mexico-20150831.osm.pbf http://download.geofabrik.de/north-america/mexico-latest.osm.pbf 
+osm2pgsql --database gis --hstore mexico-20150831.osm.pbf
 ```
 
 _Nota: asumo que ya tienes una base en Postgres lista para importar datos de OSM, si no, revisa [wiki/OSM-02-Analizando-OpenStreetMap-con-PostGIS](https://github.com/rodowi/geo-is-osm/wiki/OSM-02-Analizando-OpenStreetMap-con-PostGIS)._  
@@ -151,7 +151,38 @@ osm2pgsql --database osm --hstore santiago_chile/santiago_chile.osm
 
 Si surge el problema de 'nocolumn' se debe a que osm2pgsql no está al día. Ver https://github.com/openstreetmap/osm2pgsql/commits/master/default.style y https://github.com/rodowi/geobox/issues/13.
 
-Revisa [Osm2pgsql#Import_style en la Wiki de OSM](http://wiki.openstreetmap.org/wiki/Osm2pgsql#Import_style) para mayor información. Se resuelve utilizando [un default.style más viejo](https://github.com/openstreetmap/osm2pgsql/commit/8e8bbaab21ad6e5280e6c4936a957b147dafeef1#diff-1c6d1329105f82f6e02361cb03a7d0aa).
+Revisa [Osm2pgsql#Import_style en la Wiki de OSM](http://wiki.openstreetmap.org/wiki/Osm2pgsql#Import_style) para mayor información. Se resuelve utilizando [un default.style más viejo](https://github.com/openstreetmap/osm2pgsql/commit/8e8bbaab21ad6e5280e6c4936a957b147dafeef1#diff-1c6d1329105f82f6e02361cb03a7d0aa) o utilizando la versión más reciente de geobox.
+
+##### 2. Ejecuta el script de inicio de HighRoad
+
+```bash
+psql -U gisuser -h localhost -f high_road_views-setup.pgsql gis 
+```
+
+##### 3. Renderea un mapa centrado en el Castillo de Chapultepec
+
+Modifica `mapnik-render.py`:
+
+```python
+defaults = {
+    'fonts': 'fonts',
+    'stylesheet': 'style.xml',
+    'location': (19.420701687030153, -99.18118000030518),
+    'zoom': 12,
+    'size': (1024, 768),
+    'output': 'out.png'
+}
+```
+
+Y corre el script:
+
+```bash
+python mapnik-render.py
+```
+
+![DF high roads at zoom 12](https://raw.githubusercontent.com/rodowi/geo-is-osm/master/images/highroads-df-z12.png)
+
+El script utiliza [Cascadenik](https://github.com/mapnik/Cascadenik/wiki/Cascadenik) un preprocesador similar a CartoCSS. Para revisar las diferencias entre ambos ve a la [wiki de carto](https://github.com/mapbox/carto/wiki/Differences-With-Cascadenik). Es probable que requieras instalar dependencias con `pip install` como pyproj, Pyllow, ModestMap, y [Cascadenik](https://github.com/mapnik/Cascadenik/blob/master/INSTALL.md). También tendrás que actualizar las credenciales de acceso a Postgres en el style.mml.
 
 ### Algunas referencias 
 - [Sobre estilo en mapas](https://github.com/rodowi/geo-is-osm/wiki/Referencias#estilo)  
