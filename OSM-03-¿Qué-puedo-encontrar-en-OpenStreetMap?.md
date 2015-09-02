@@ -17,6 +17,8 @@ createdb --encoding=UTF8 --owner=georod osm
 psql -d osm -c 'CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology; CREATE EXTENSION hstore;'  
 ```
 
+_Nota: el parámetro hstore es muy recomendable, ya que integra tags en una columna de tipo hstore, que es similar a los diccionarios de python. Esto te permite hacer mejores queries y buscar etiquetas no tan comunes. Para mayor información ve a [la documentación de osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql#hstore)._
+
 ### ¿Qué puedo encontrar en OpenStreetMap?  
 
 [Ver la lista de etiquetas en la Wiki de OpenStreetMap](http://wiki.openstreetmap.org/wiki/Map_Features)
