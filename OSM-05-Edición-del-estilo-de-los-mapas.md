@@ -133,6 +133,8 @@ Ver [UsingCustomFonts de Mapnik](https://github.com/mapnik/mapnik/wiki/UsingCust
 
 ### Mapas viales con [HighRoad](https://github.com/migurski/HighRoad)
 
+[HighRoad](https://github.com/migurski/HighRoad) es una serie de scripts que generan vistas sobre una base de datos Postgresql con tablas generadas por osm2pgsql. Estas vistas simplifican la extracción de información para niveles de zoom y tipos de vialidades, que resultan muy prácticas para renderear mapas de movilidad.
+
 ##### 1. Descargamos e importamos el archivo OSM de México a Postgres
 
 ```bash
