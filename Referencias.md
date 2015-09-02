@@ -26,6 +26,7 @@
 - [Rendering OpenStreetMap Data using Mapnik](http://www.slideshare.net/jones139/rendering-openstreetmap-data-using-mapnik)  
 - [CartoCSS ✍ stylesheets for maps](http://www.macwright.org/presentations/carto-foss4g/)  
 - [Carto Documentation](https://github.com/mapbox/carto/blob/master/docs/latest.md)  
+- [Advanced Label Placement with CartoCSS and PostGIS](https://www.mapbox.com/tilemill/docs/guides/labels-advanced/)  
 
 ## Visualización 
 * [OpenLayers 3](http://openlayers.org/en/v3.8.2/doc/tutorials/introduction.html)  
