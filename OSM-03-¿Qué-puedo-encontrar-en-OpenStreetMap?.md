@@ -4,14 +4,14 @@ Ve la entrada [Descarga una región de OSM](https://github.com/rodowi/geo-is-osm
 
 ### Crea una base de datos con PostGIS
 
-```
+```bash
 createdb --encoding=UTF8 --owner=georod osm
 psql -d osm -c 'CREATE EXTENSION postgis; CREATE EXTENSION postgis_topology; CREATE EXTENSION hstore;'  
 ```
 
 ### Importar OSM a Postgres usando [osm2pgsql](http://wiki.openstreetmap.org/wiki/Osm2pgsql)  
 
-```
+```bash
 osm2pgsql --database osm --username georod --hstore mexico-latest.osm.pbf
 ```
 
