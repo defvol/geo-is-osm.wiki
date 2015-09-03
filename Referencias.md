@@ -21,6 +21,7 @@
 ## Procesamiento  
 * [Uso de la línea de comandos (sort, awk, cut) para filtrar GBs de datos de información de vuelos históricos](http://stat-computing.org/dataexpo/2009/unix-tools.html)  
 * [Build vector tilesets from large collections of GeoJSON features.](https://github.com/mapbox/tippecanoe)  
+* [OSM Place-ranks](https://github.com/mapbox/osm-place-ranks)  
 
 ## Estilo
 - [Rendering OpenStreetMap Data using Mapnik](http://www.slideshare.net/jones139/rendering-openstreetmap-data-using-mapnik)  
