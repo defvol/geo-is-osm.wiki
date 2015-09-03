@@ -187,6 +187,34 @@ python mapnik-render.py
 
 El script utiliza [Cascadenik](https://github.com/mapnik/Cascadenik/wiki/Cascadenik) un preprocesador similar a CartoCSS. Para revisar las diferencias entre ambos ve a la [wiki de carto](https://github.com/mapbox/carto/wiki/Differences-With-Cascadenik). Es probable que requieras instalar dependencias con `pip install` como pyproj, [Pyllow](http://stackoverflow.com/questions/8863917/importerror-no-module-named-pil), ModestMap, y [Cascadenik](https://github.com/mapnik/Cascadenik/blob/master/INSTALL.md). También tendrás que actualizar las credenciales de acceso a Postgres en el style.mml.
 
+Si queremos agregar una capa de rutas de bicicleta, basta con agregar una nueva capa.
+
+style.mml
+```xml
+<Layer id="pedcycle" srs="&epsg900913;">
+  ...
+  <Parameter name="table">
+    (SELECT way FROM planet_osm_line WHERE highway IN 
+      ('footpath', 'track', 'footway', 'steps', 'pedestrian', 'path', 'cycleway')
+    ) AS pedcycle
+  </Parameter>
+</Layer>
+```
+stylesheet.mss
+```cartocss
+#pedcycle[zoom>=13] {
+  line-width: 1.5;
+  line-color: #7de077;
+} 
+```
+
+y compilamos
+```bash
+% cascadenik-compile.py style.mml style.xml; python mapnik-render.py
+```
+
+![DF high roads and cycleways at zoom 15](https://raw.githubusercontent.com/rodowi/geo-is-osm/master/images/highroads-cycles-df-z15.png)
+
 ### Algunas referencias 
 - [Sobre estilo en mapas](https://github.com/rodowi/geo-is-osm/wiki/Referencias#estilo)  
 - [Map Features - OpenStreetMap](https://github.com/rodowi/geo-is-osm/wiki/Referencias#openstreetmap)  
