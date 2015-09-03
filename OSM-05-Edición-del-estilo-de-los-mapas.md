@@ -2,7 +2,7 @@ Una de las cosas que más me sorprenden de la comunidad de OpenStreetMap es la c
 
 En este tutorial exploraré el proceso de generación de mapas con estilo propio, desde las piezas que generan este flujo de trabajo, hasta herramientas más completas que integran todo el proceso.
 
-**TODO: agregar imagen**
+![DF high roads and cycleways at zoom 15](https://raw.githubusercontent.com/rodowi/geo-is-osm/master/images/highroads-cycles-df-z15.png)
 
 ### ¿Qué necesitamos?
 - [Mapnik](http://wiki.openstreetmap.org/wiki/Mapnik): La librería para generar mapas.
@@ -189,7 +189,7 @@ El script utiliza [Cascadenik](https://github.com/mapnik/Cascadenik/wiki/Cascade
 
 Si queremos agregar una capa de rutas de bicicleta, basta con agregar una nueva capa.
 
-style.mml
+_style.mml_
 ```xml
 <Layer id="pedcycle" srs="&epsg900913;">
   ...
@@ -200,7 +200,8 @@ style.mml
   </Parameter>
 </Layer>
 ```
-stylesheet.mss
+
+_stylesheet.mss_
 ```cartocss
 #pedcycle[zoom>=13] {
   line-width: 1.5;
@@ -208,12 +209,11 @@ stylesheet.mss
 } 
 ```
 
-y compilamos
 ```bash
 % cascadenik-compile.py style.mml style.xml; python mapnik-render.py
 ```
 
-![DF high roads and cycleways at zoom 15](https://raw.githubusercontent.com/rodowi/geo-is-osm/master/images/highroads-cycles-df-z15.png)
+y compilamos para lograr una imagen como la del inicio de este tutorial.
 
 ### Algunas referencias 
 - [Sobre estilo en mapas](https://github.com/rodowi/geo-is-osm/wiki/Referencias#estilo)  
