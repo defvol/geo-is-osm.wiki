@@ -25,7 +25,7 @@ El tutorial de [osm-history-renderer](https://github.com/MaZderMind/osm-history-
 ```bash
 sudo apt-get update
 sudo apt-get install doxygen clang libgeos-dev libgeos++-dev libsparsehash-dev \
-    subversion postgresql-contrib-9.1 python-dateutil
+    subversion python-dateutil
 ```
 
 ##### 2. Preparar datos históricos de una región
