@@ -24,7 +24,7 @@ El tutorial de [osm-history-renderer](https://github.com/MaZderMind/osm-history-
 
 ```bash
 sudo apt-get update
-sudo apt-get install doxygen clang libgeos-dev libgeos++-dev libsparsehash-dev \
+sudo apt-get install doxygen clang libgeos++-dev libsparsehash-dev \
     subversion python-dateutil
 ```
 
