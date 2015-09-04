@@ -34,7 +34,7 @@ Haremos el ejercicio de hacer un Zestimate rudimentario utilizando conjuntos de 
 
 **Nota:** En un escenario ideal, tendríamos precios de compra-venta, impuestos, e información catastral.
 
-**Caso:** una pareja joven, buscando una zona con escuelas preescolares a walking-distance, ciclovías, y demografía con familias con niños chicos. Y con parques y entrenamiento sano cerca.
+**Caso:** una pareja joven, buscando una zona con escuelas preescolares a walking-distance, ciclovías, y demografía con familias con niños chicos. Y con parques y entretenimiento sano cerca.
 
 Intentaremos hacer un Zestimate rudimentario con:
 - Fuentes oficiales
