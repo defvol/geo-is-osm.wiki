@@ -1,7 +1,8 @@
 
 ## Intros
 * [mapschool - a free introduction to geo](http://mapschool.io/) 
-* [SRID](https://en.wikipedia.org/wiki/SRID)
+* [SRID](https://en.wikipedia.org/wiki/SRID)  
+* [geo-how-to](https://github.com/nvkelso/geo-how-to)  
 
 ## OpenStreetMap  
 - [Map Features - OpenStreetMap](https://wiki.openstreetmap.org/wiki/Map_Features)  
