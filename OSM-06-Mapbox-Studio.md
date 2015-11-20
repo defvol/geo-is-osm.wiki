@@ -10,7 +10,8 @@ https://www.mapbox.com/help/getting-started-cartocss/
 - Layers
 - Docs
 
-https://www.mapbox.com/help/cartocss-in-studio/
+Referencia: https://www.mapbox.com/help/cartocss-in-studio/
+Ejercicio: https://www.mapbox.com/help/style-quickstart/
 
 ## Datos
 https://www.mapbox.com/help/source-quickstart/
