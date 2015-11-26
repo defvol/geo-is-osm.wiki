@@ -15,6 +15,7 @@
 * [PostGIS/Installation - OpenStreetMap Wiki](http://wiki.openstreetmap.org/wiki/PostGIS/Installation#General)  
 * [Algunos trucos de PostGIS de @rodowi](https://gist.github.com/rodowi/9966926)  
 * [Como armar rápidamente una base de datos con sqlite3](http://stat-computing.org/dataexpo/2009/sqlite.html)  
+* [Intro a PostGIS de Penn State](https://www.e-education.psu.edu/spatialdb/node/1958)  
 
 ## Código
 * [A gallery of interesting IPython Notebooks](https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks)  
