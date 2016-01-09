@@ -80,6 +80,8 @@ module.exports = function(data, tile, writeData, done) {
 };
 ```
 
+Si todo sale bien, deberá arrojar de resultado 894 edificios (al 6 de Enero de 2016).
+
 Es importante saber la estructura de datos dentro del parámetro `data` que recibe la función `map`. Los datos vienen anidados en fuente (source), capas (layers) y geometrías (un feature en [GeoJSON](http://geojson.org/)).
 
 ```javascript
