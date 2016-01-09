@@ -108,6 +108,8 @@ _feature[n]_
 
 Para información al día, revisa la documentación (y código) del repositorio [github.com/mapbox/tile-reduce](https://github.com/mapbox/tile-reduce) ya que el código cambia constantemente. Esta artículo está actualizado a Enero del 2016.
 
+Si quieres ver un ejemplo más completo checa [rodowi/tilestat](https://github.com/rodowi/tilestat).
+
 ## Referencias
 
 - [Quality analysis for OpenStreetMap - Mapbox](https://www.mapbox.com/blog/osm-qa-tiles/).
