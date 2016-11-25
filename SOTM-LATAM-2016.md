@@ -13,7 +13,7 @@ _Workshop presented at [State of the Map LATAM 2016](http://state.osmlatam.org/)
 
 ## Intro
 
-- I'm Rodolfo Wilhelmy (@rodowi) and I work as engineer at Mapbox.
+- I'm Rodolfo Wilhelmy ([@rodowi](https://github.com/rodowi)) and I work as engineer at Mapbox.
 - At Mapbox we build platforms on top of OpenStreetMap to provide the 'geo' in your app, from beautiful customized maps to geocoding and navigation.
 - We work in the open with the OpenStreetMap community to create the best map, and we build open source tools to push our mapping efforts to the next level.
 
@@ -200,5 +200,5 @@ _2. Find unconnected places in your region_
 
 ## Next steps:
 
-- For a deep dive on how we use these tools everyday on OSM, join @rub21's workshop tomorrow at 10 AM.
+- For a deep dive on how we use these tools everyday on OSM, join [@rub21](https://github.com/rub21)'s workshop tomorrow at 10 AM.
 - Stay in touch, follow [@mapbox](https://twitter.com/mapbox) on Twitter.
