@@ -163,15 +163,13 @@ Hurricane AMANDA (EP012014) Advisory #13 (120H forecast) a las 1:00 AM PDT Fri M
 
 POINT(-110.6 18.4)
 
+[Hurricane and Tropical Storm Watch/Warning Breakpoints](http://www.nhc.noaa.gov/breakpoints/)
+
 _Calculate the area of Biblioteca Mário de Andrade_
 
 [Biblioteca on OSM](https://www.openstreetmap.org/way/48661210)
 
-_Which state am I clicking at?_
-
-[Geopolitical polygons](https://twitter.com/lucks17/status/778986641130070017)
-
-_Bonus: calculate the length of all roads in Baja from a GeoJSON file_
+_Bonus: calculate the length of all roads in a GeoJSON file_
 
 Extracting highways on a bounding box from QA tiles for Mexico:
 
