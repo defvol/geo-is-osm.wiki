@@ -85,7 +85,13 @@ Highlights:
 So, how large is a tile? Check this
 [tile grid](http://rclark.github.io/L.TileGridLayer/example/) to get an idea.
 
-Demo: count length of all roads in a country
+Demo: count length of all roads in Mexico
+
+```js
+  if (feature.properties.highway && feature.geometry.type === 'LineString') {
+    lengthOfRoads += turf.lineDistance(feature)
+  }
+```
 
 ```bash
 % ./index.js
@@ -95,7 +101,13 @@ Processing tile coords from "osmdata" source.
 Length of all roads: 617964.3081136671 KM
 ```
 
-Demo: area of all buildings
+Demo: area of all buildings in Mexico
+
+```js
+  if (feature.properties.building && feature.geometry.type === 'Polygon') {
+    areaOfBuildings += turf.area(feature)
+  }
+```
 
 ```bash
 ./index.js
