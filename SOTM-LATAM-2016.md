@@ -78,7 +78,7 @@ Demo: compute area of a random geojsonio polygon
 
 Highlights:
 
-* Divides the problem in smaller regions (tiles).
+* Splits the problem into smaller regions (divide-and-conquer on tiles).
 * Runs a map function on each tile.
 * Leverages multi-core machines.
 
@@ -88,9 +88,9 @@ So, how large is a tile? Check this
 Demo: count length of all roads in Mexico
 
 ```js
-  if (feature.properties.highway && feature.geometry.type === 'LineString') {
-    lengthOfRoads += turf.lineDistance(feature)
-  }
+if (feature.properties.highway && feature.geometry.type === 'LineString') {
+  lengthOfRoads += turf.lineDistance(feature)
+}
 ```
 
 ```bash
@@ -104,9 +104,9 @@ Length of all roads: 617964.3081136671 KM
 Demo: area of all buildings in Mexico
 
 ```js
-  if (feature.properties.building && feature.geometry.type === 'Polygon') {
-    areaOfBuildings += turf.area(feature)
-  }
+if (feature.properties.building && feature.geometry.type === 'Polygon') {
+  areaOfBuildings += turf.area(feature)
+}
 ```
 
 ```bash
