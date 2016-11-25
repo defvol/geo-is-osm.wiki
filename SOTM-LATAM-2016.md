@@ -16,10 +16,11 @@ _Workshop presented at [State of the Map LATAM 2016](http://state.osmlatam.org/)
 - I'm Rodolfo Wilhelmy (@rodowi) and I work as engineer at Mapbox.
 - At Mapbox we build platforms on top of OpenStreetMap to provide the 'geo' in your app, from beautiful customized maps to geocoding and navigation.
 - We work in the open with the OpenStreetMap community to create the best map, and we build open source tools to push our mapping efforts to the next level.
-- So, why this talk? Why use JavaScript instead of PostGIS or other well-tested GIS platforms?
+
+So, why this talk? Why use JavaScript instead of PostGIS or other well-tested GIS platforms?
   - **Easier**: JS is easier for anyone to learn and use.
   - **Browser**: Run queries in the browser (you can skip a backend setup).
-  - **Faster**: You can stream massive datasets and run fast computations by means of nodejs streams and map-reduce algorithms.
+  - **Faster**: You can stream massive datasets and run fast computations by means of nodejs streams and map-reduce algorithms (on any computer).
 
 Check [postgis_wizardry.md](https://gist.github.com/rodowi/9966926) for a collection of PostGIS scripts to find intersections, closest points, and computational geometry that we will tackle with a few lines of code in JavaScript.
 
