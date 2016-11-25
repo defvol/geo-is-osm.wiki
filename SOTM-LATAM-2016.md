@@ -151,13 +151,13 @@ External sources:
 
 ### Turf.js
 
-_Find the distance between these two states (polygons)_
+_01 - Find the distance between these two states (polygons)_
 
 Baja California and Quintana Roo
 
 Dataset: https://github.com/rodowi/marco/blob/master/estados.min.geojson
 
-_Which are the two closest ports to the hurricane?_
+_02 - Which are the two closest ports to the hurricane?_
 
 Hurricane AMANDA (EP012014) Advisory #13 (120H forecast) a las 1:00 AM PDT Fri May 30, 2014
 
@@ -165,7 +165,7 @@ POINT(-110.6 18.4)
 
 [Hurricane and Tropical Storm Watch/Warning Breakpoints](http://www.nhc.noaa.gov/breakpoints/)
 
-_Calculate the area of Biblioteca Mário de Andrade_
+_03 - Calculate the area of Biblioteca Mário de Andrade_
 
 [Biblioteca on OSM](https://www.openstreetmap.org/way/48661210)
 
